@@ -173,6 +173,16 @@
    "u": "https://oazis.app/evenements/a-vos-des-prets-contez"
   },
   {
+   "id": "allaitement-avril-2027",
+   "d": "2027-04-20",
+   "h": "17 h 30 à 19 h",
+   "t": "Atelier allaitement",
+   "l": "L'Envol",
+   "v": "Saint-Rémy",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/atelier-allaitement-du-20-avril/"
+  },
+  {
    "id": "allaitement-fevrier",
    "d": "2027-02-02",
    "h": "17 h 30 à 19 h",
@@ -183,15 +193,26 @@
    "u": "https://www.ville-st-remy-chevreuse.fr/evenement/atelier-allaitement-du-17-mars-3-2/"
   },
   {
+   "id": "allaitement-juin-2027",
+   "d": "2027-06-15",
+   "h": "17 h 30 à 19 h",
+   "t": "Atelier allaitement",
+   "l": "L'Envol",
+   "v": "Saint-Rémy",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/atelier-allaitement-du-15-juin/"
+  },
+  {
    "id": "atelier-couture",
    "d": "2027-01-20",
-   "h": "Après-midi",
-   "t": "Atelier couture",
+   "h": "16 h 30",
+   "t": "Atelier couture : habille ton doudou",
    "l": "Orite des mots, librairie-café",
    "v": "Saint-Rémy",
    "k": "e",
-   "n": "Nuits de la lecture. Habiller son doudou et créer son histoire. Heure exacte à confirmer.",
-   "s": "Affiche de la librairie"
+   "n": "Nuits de la lecture. Dès 6 ans, 10 € par personne, 8 places.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/mercredi-20-janvier/"
   },
   {
    "id": "aventures-de-noel",
@@ -237,6 +258,29 @@
    "s": "Affiche de la librairie, vue dans le groupe Signal Infos Saint Rémy"
   },
   {
+   "id": "cavrosarts-2027",
+   "d": "2027-07-02",
+   "h": "20 h 30",
+   "t": "Festival CavrosArts",
+   "l": "Espace Jean Racine",
+   "v": "Saint-Rémy",
+   "n": "Concert.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/festival-cavrosarts/"
+  },
+  {
+   "id": "chevreuse-a-la-carte-2027",
+   "d": "2027-02-27",
+   "f": "2027-03-07",
+   "h": "10 h 30 à 18 h",
+   "t": "Chevreuse à la carte",
+   "l": "Séchoir à Peaux",
+   "v": "Chevreuse",
+   "n": "Exposition.",
+   "s": "Mairie de Chevreuse",
+   "u": "https://www.chevreuse.fr/agenda/969-exposition-chevreuse-a-la-carte"
+  },
+  {
    "id": "cine-elio",
    "d": "2027-02-16",
    "h": "14 h 30",
@@ -259,6 +303,18 @@
    "n": "Avec le sociologue Camille Peugny.",
    "s": "Mairie de Saint-Rémy",
    "u": "https://www.ville-st-remy-chevreuse.fr/evenement/creusement-des-inegalites-et-cohesion-sociale/"
+  },
+  {
+   "id": "conte-immersif-2027",
+   "d": "2027-01-20",
+   "h": "14 h 30 à 16 h 30",
+   "t": "Conte immersif : Texou, capitaine des mers",
+   "l": "Salle Marie-Curie, 15 rue Ditte",
+   "v": "Saint-Rémy",
+   "k": "ge",
+   "n": "Nuits de la lecture. Dès 5 ans.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/mercredi-20-janvier/"
   },
   {
    "id": "decafeines",
@@ -307,6 +363,16 @@
    "u": "https://www.destination-yvelines.fr/evenement/exposition-entre-les-mondes-a-chevreuse/"
   },
   {
+   "id": "entretien-litteraire-musical",
+   "d": "2027-04-30",
+   "h": "20 h 30",
+   "t": "Entretien littéraire et musical",
+   "l": "Théâtre Raymond-Devos",
+   "v": "Saint-Rémy",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/entretien-litteraire-et-musical/"
+  },
+  {
    "id": "epreuves-de-lumiere",
    "d": "2026-07-04",
    "f": "2027-01-03",
@@ -326,6 +392,17 @@
    "v": "Chevreuse",
    "s": "Mairie de Chevreuse",
    "u": "https://www.chevreuse.fr/agenda/973-exposition-de-larc"
+  },
+  {
+   "id": "expo-devos-commerces",
+   "d": "2026-12-27",
+   "f": "2027-04-30",
+   "t": "Devos, 20 ans après",
+   "l": "Chez les commerçants et à la Maison-musée",
+   "v": "Saint-Rémy",
+   "n": "Aquarelles exposées dans les vitrines et les commerces.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/actualite/devos-20-ans-apres-exposition-aquarelles/"
   },
   {
    "id": "expo-ecriture",
@@ -348,6 +425,27 @@
    "n": "Nuits de la lecture.",
    "s": "Oazis",
    "u": "https://oazis.app/evenements/fabrique-a-souvenirs"
+  },
+  {
+   "id": "fete-musique-2027",
+   "d": "2027-06-21",
+   "t": "Fête de la musique",
+   "l": "2 rue Victor Hugo",
+   "v": "Saint-Rémy",
+   "n": "Programme et horaires à confirmer.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/fete-de-la-musique-6-2/"
+  },
+  {
+   "id": "futurs-nostalgiques-2027",
+   "d": "2027-07-02",
+   "f": "2027-07-04",
+   "t": "Les Futurs Nostalgiques",
+   "l": "Clairière de Beauplan",
+   "v": "Saint-Rémy",
+   "n": "Spectacles. Plusieurs horaires par jour, à lire sur la page.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/les-futurs-nostalgiques/"
   },
   {
    "id": "galette-seniors",
@@ -387,13 +485,38 @@
   {
    "id": "lecture-atelier-creatif",
    "d": "2027-01-20",
-   "h": "Matin",
+   "h": "11 h à 12 h",
    "t": "Lecture et atelier créatif",
    "l": "Orite des mots, librairie-café",
    "v": "Saint-Rémy",
    "k": "e",
-   "n": "Nuits de la lecture. Heure exacte à confirmer.",
-   "s": "Affiche de la librairie"
+   "n": "Nuits de la lecture. Parents et enfants dès 5 ans, 15 € par duo, 8 places.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/mercredi-20-janvier/"
+  },
+  {
+   "id": "lecture-musicale-devos-2027",
+   "d": "2027-01-22",
+   "h": "19 h",
+   "t": "Des mots pour ne jamais grandir, lecture musicale",
+   "l": "Maison-Musée Raymond Devos, 10 rue de Paris",
+   "v": "Saint-Rémy",
+   "k": "g",
+   "n": "Nuits de la lecture. 30 places, sur réservation auprès du musée.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/vendredi-22-janvier/"
+  },
+  {
+   "id": "loomie",
+   "d": "2027-03-21",
+   "h": "15 h 30",
+   "t": "Loomie",
+   "l": "Théâtre Raymond-Devos",
+   "v": "Saint-Rémy",
+   "k": "e",
+   "n": "Petite enfance.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/loomie/"
   },
   {
    "id": "maquettes",
