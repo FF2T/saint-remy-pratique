@@ -7,8 +7,10 @@ const garder=(o,k)=>Object.fromEntries(k.filter(c=>o[c]!==undefined&&o[c]!=='').
 const tri=(a,b)=>a.id<b.id?-1:1;
 const infos=lire(fi).filter(x=>x.data.b==='o'&&!x.data.off&&(!x.data.f||x.data.f>=T)).map(x=>({id:x.id,...garder(x.data,['r','t','l','d','f','s','u','b','a'])})).sort(tri);
 const sorties=lire(fs).filter(x=>!x.data.off&&(x.data.f||x.data.d)>=T).map(x=>({id:x.id,...garder(x.data,['d','f','h','t','l','v','k','n','s','u'])})).sort(tri);
-if(!infos.length||!sorties.length)throw Error('Export vide : rien n\'est écrit.');
+if(!infos.length)throw Error('Export vide : rien n\'est écrit.');
 const t=JSON.stringify({infos,sorties});
 if(/signal\.group|(?:\+33 ?|0)[67](?:[ .]?\d\d){4}|[\w.]+@[\w.]+/.test(t))throw Error('Lien de groupe, mobile ou adresse mail : rien n\'est écrit.');
+let av='';try{const{infos,sorties}=JSON.parse(readFileSync('site/publie.json','utf8'));av=JSON.stringify({infos,sorties})}catch{}
+if(av===t){console.log('Inchangé');process.exit(0)}
 writeFileSync('site/publie.json',JSON.stringify({maj:T,infos,sorties},null,1)+'\n');
 console.log(`${infos.length} infos officielles, ${sorties.length} sorties.`);

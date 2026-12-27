@@ -15,7 +15,8 @@ const S={
   conte:{d:jour(3),f:'',h:'10 h 30',t:'Contes pour enfants (fictif)',l:'Bibliothèque',v:'Saint-Rémy',k:'ge',n:'',s:'Affiche',u:''},
   concert:{d:jour(6),f:'',h:'20 h à 22 h',t:'Concert (fictif)',l:'Église',v:'Chevreuse',k:'',n:'10 €.',s:'Affiche',u:'https://example.org/'}},
  attente:lecteur?{}:{'acces-relecteur':{repere:true}},
- config:{signal:{lien:''}}};
+ config:{signal:{lien:''},copie:{tache:'tache-fictive'}}};
+const mcp={callTool:async(s,o,a)=>{(window.copies??=[]).push([s,o,a.trigger_id]);return{payload:{}}}};
 const abonnes=[],doc=(id,o)=>({id,exists:!!o,data:()=>Object.freeze({...o})}),prevenir=()=>abonnes.forEach(f=>f());
 const suivre=f=>{abonnes.push(f);setTimeout(f)};
 const ecrire=f=>async o=>{if(lecteur)throw Error('refusé');f(o);prevenir()};
@@ -23,5 +24,5 @@ const db={
  collection:c=>({onSnapshot:f=>suivre(()=>f({docs:Object.entries(S[c]).map(([i,o])=>doc(i,o))}))}),
  doc:p=>{const[c,i]=p.split('/');return{set:ecrire(o=>S[c][i]=o),update:ecrire(o=>S[c][i]={...S[c][i],...o}),delete:ecrire(()=>delete S[c][i]),onSnapshot:f=>suivre(()=>f(doc(i,S[c][i])))}}};
 const sample={json:async(q,o)=>o?.images?{titre:'Affiche lue (fictif)',date:jour(8),heure:'18 h',lieu:'Salle du Lac',ville:'Saint-Rémy',note:'Réponse simulée.',gratuit:true,enfants:false}:[{rubrique:'Déchets',titre:'Tri simulé (fictif)',texte:'Le vrai tri se teste dans Claude.',jusquau:jour(2),confirmer:true}]};
-window.claude={use:async n=>({db,sample})[n]??null};
+window.claude={use:async n=>({db,sample,mcp})[n]??null};
 }

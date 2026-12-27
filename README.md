@@ -48,4 +48,4 @@ Une sortie : `d` début, `f` fin, `h` heure, `t` titre, `l` lieu, `v` commune, `
 ## Limites connues
 
 - Le tri des messages et la lecture d'affiches se testent dans Claude. La recette renvoie une réponse simulée.
-- Le site public est une copie : une info validée dans Claude n'y arrive qu'à l'export suivant.
+- Le site public est une copie. « Publier » et « C'est périmé » lancent la tâche Claude du propriétaire, qui met à jour `site/publie.json`. Un passage de rattrapage a lieu à 12 h 43 et 20 h 43, utile quand un autre relecteur valide.

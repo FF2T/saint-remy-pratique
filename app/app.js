@@ -11,6 +11,13 @@ const lireInfo=(id,o)=>({id,r:tx(o.r),t:tx(o.t),l:(Array.isArray(o.l)?o.l:[]).ma
 const lireSortie=(id,o)=>({id,d:dt(o.d)||T,f:dt(o.f),h:tx(o.h),t:tx(o.t),l:tx(o.l),v:tx(o.v),k:tx(o.k),n:tx(o.n),s:tx(o.s),u:tx(o.u),off:!!o.off});
 const nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const nu=({id,off,...o})=>o;
+// Copie vers le site public : une tâche Claude du propriétaire, lancée 15 s après la dernière validation. Sinon, elle passe à heures fixes.
+const versPublic=e=>!e.r||lv(e)==='o';let tache='',minuteur=0;
+const PLUS_TARD='Le site public suivra au prochain passage, vers 12 h 45 ou 20 h 45.';
+async function copier(){clearTimeout(minuteur);minuteur=0;$('cs').textContent='Copie vers le site public…';
+ try{const m=await claude.use('mcp');if(!m||!tache)throw 0;await m.callTool('Claude Code Remote','fire_trigger',{trigger_id:tache});$('cs').textContent='Copie lancée. Le site public sera à jour dans quelques minutes.'}
+ catch{$('cs').textContent=PLUS_TARD}}
+const prevoir=()=>{clearTimeout(minuteur);$('cs').textContent='Copie vers le site public dans 15 secondes. Garde la page ouverte.';minuteur=setTimeout(copier,15000)};
 async function ecrire(f,ok){if(!db){toast('Base partagée indisponible. Rien n\'est enregistré.');return false}try{await f();if(ok)toast(ok);return true}catch(e){toast('Non enregistré. Vérifie ta connexion et tes droits.');return false}}
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let mine=load('sr-mine',[]),rub='',gl='';
@@ -54,7 +61,7 @@ function infos(){const A=live(),q=norm($('iq').value.trim());
  $('is').textContent=q||rub?'':'Les infos urgentes et celles de la semaine. Le reste est dans les rubriques.';
  $('it').textContent=q?'Résultats':rub||'À la une';
  $('il').innerHTML=L.map(x=>`<article class="inf ${x.a?'a':''}">${bd(x)}<h3>${esc(x.t)}</h3><ul>${x.l.map(y=>`<li>${esc(y).replace(/(\d) h( (?=\d\d))?/g,(m,a,b)=>a+'\u00a0h'+(b?'\u00a0':''))}</li>`).join('')}</ul><div class="row"><p class="s">${age(x.d)}. ${/^https:/.test(x.u||'')?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.s)}</a>`:esc(x.s)}.</p></div><div class="row">${gl?`<a class="btn re" data-re="${esc(x.id)}" href="${esc(gl)}" target="_blank" rel="noopener">Réagir dans Signal</a>`:`<button class="re" data-re="${esc(x.id)}">Réagir dans Signal</button>`}${relecteur?`<button class="old" data-old="${esc(x.id)}">C'est périmé</button>`:''}</div></article>`).join('')||`<p class="none">${pret?'Rien là-dessus pour l\'instant. Pose la question dans Signal. La réponse sera rangée ici.':'Chargement des infos…'}</p>`}
-const pl=()=>$('pl').innerHTML=pend.map(e=>`<div class="p"><p class="s">${e.r?esc(e.r):'Sorties'}</p>${e.r?`<button class="bd ${lv(e)}" data-lv="${esc(e.id)}" aria-label="Fiabilité : ${BD[lv(e)]}. Appuyer pour changer">${BD[lv(e)]}, changer</button>`:''}<h3>${esc(e.t)}</h3><p>${e.r?esc(e.l.join(' ')):`${esc(cap(day(e.d)))}${e.h?', '+esc(e.h):''}. ${esc(e.l)}, ${esc(e.v)}`}</p>${e.f&&e.r?`<p class="s">Valable jusqu'au ${esc(day(e.f))}</p>`:''}${e.n?`<p class="s">${esc(e.n)}</p>`:''}<p class="s">Source : ${/^https:/.test(e.u)?`<a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.s)}</a>`:esc(e.s||'non précisée')}.${[...I,...E].some(x=>x.id===e.id)?' <b>Remplace la fiche déjà en ligne.</b>':''}</p><div class="row"><button class="go" data-ok="${esc(e.id)}">Publier</button><button data-no="${esc(e.id)}">Refuser</button></div></div>`).join('')||'<p class="none">Tout est traité.</p>';
+const pl=()=>$('pl').innerHTML=pend.map(e=>`<div class="p"><p class="s">${e.r?esc(e.r):'Sorties'}</p>${e.r?`<button class="bd ${lv(e)}" data-lv="${esc(e.id)}" aria-label="Fiabilité : ${BD[lv(e)]}. Appuyer pour changer">${BD[lv(e)]}, changer</button>`:''}<h3>${esc(e.t)}</h3><p>${e.r?esc(e.l.join(' ')):`${esc(cap(day(e.d)))}${e.h?', '+esc(e.h):''}. ${esc(e.l)}, ${esc(e.v)}`}</p>${e.f&&e.r?`<p class="s">Valable jusqu'au ${esc(day(e.f))}</p>`:''}${e.n?`<p class="s">${esc(e.n)}</p>`:''}<p class="s">Source : ${/^https:/.test(e.u)?`<a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.s)}</a>`:esc(e.s||'non précisée')}.${[...I,...E].some(x=>x.id===e.id)?' <b>Remplace la fiche déjà en ligne.</b>':''}</p><p class="s">${versPublic(e)?'Ira sur le site public, visible de tous.':'Restera dans Claude. Seul le badge « Officiel » part sur le site public.'}</p><div class="row"><button class="go" data-ok="${esc(e.id)}">Publier</button><button data-no="${esc(e.id)}">Refuser</button></div></div>`).join('')||'<p class="none">Tout est traité.</p>';
 // Fiches créées sur cet appareil avant la base partagée.
 const anciennes=()=>[...load('sr-inf',[]),...load('sr-pub',[]),...load('sr-pend',[])].filter(x=>x&&x.id!=='x1');
 const reprise=()=>{const n=anciennes().length;$('rep').hidden=!n;$('repb').textContent=`Reprendre ${n} ${n>1?'fiches':'fiche'} de l'ancienne version`};
@@ -80,10 +87,10 @@ document.addEventListener('click',ev=>{const re=ev.target.closest('[data-re]');i
  else if(s.c)copy(msg(find(s.c)))
  else if(s.i)ics(find(s.i))
  else if('x' in s)$('dlg').close()
- else if(s.ok||s.no){const id=s.ok||s.no,e=pend.find(x=>x.id===id);if(!e)return;b.disabled=true;ecrire(async()=>{if(s.ok)await db.doc((e.r?'infos/':'sorties/')+id).set(nu(e));if(s.ok)await db.doc('attente/'+id).delete();else await db.doc('attente/'+id).update({off:true})},s.ok?'Publié pour tout le monde.':'Refusé.').then(ok=>{if(!ok)b.disabled=false})}
+ else if(s.ok||s.no){const id=s.ok||s.no,e=pend.find(x=>x.id===id);if(!e)return;b.disabled=true;ecrire(async()=>{if(s.ok)await db.doc((e.r?'infos/':'sorties/')+id).set(nu(e));if(s.ok)await db.doc('attente/'+id).delete();else await db.doc('attente/'+id).update({off:true})},s.ok?'Publié.':'Refusé.').then(ok=>{if(!ok)b.disabled=false;else if(s.ok&&(versPublic(e)||I.some(x=>x.id===id&&versPublic(x))))prevoir()})}
  else if(s.r){const L=$('bar').scrollLeft;rub=s.r==='*'?'':s.r;$('iq').value='';infos();$('bar').scrollLeft=L;const p=$('bar').querySelector('[aria-pressed=true]');if(p){const B=$('bar');if(p.offsetLeft<B.scrollLeft||p.offsetLeft+p.offsetWidth>B.scrollLeft+B.clientWidth)B.scrollLeft=p.offsetLeft-60}$('it').scrollIntoView({block:'start'})}
- else if(s.old)ecrire(()=>db.doc('infos/'+s.old).update({off:true}),'Retiré. Tu peux le remettre depuis l\'espace relecteurs.')
- else if(s.back)ecrire(()=>db.doc('infos/'+s.back).update({off:false,d:T}),'Remis en ligne.')
+ else if(s.old){const e=I.find(x=>x.id===s.old);ecrire(()=>db.doc('infos/'+s.old).update({off:true}),'Retiré. Tu peux le remettre depuis l\'espace relecteurs.').then(ok=>{if(ok&&e&&versPublic(e))prevoir()})}
+ else if(s.back){const e=retire.find(x=>x.id===s.back);ecrire(()=>db.doc('infos/'+s.back).update({off:false,d:T}),'Remis en ligne.').then(ok=>{if(ok&&e&&versPublic(e))prevoir()})}
  else if(s.lv){const e=pend.find(x=>x.id===s.lv);if(e)ecrire(()=>db.doc('attente/'+e.id).update({b:{c:'h',h:'o',o:'c'}[lv(e)]}))}
  else if(b.id==='repb')ecrire(async()=>{for(const x of anciennes()){const y=nu(x);delete y.c;await db.doc('attente/'+nid()).set(x.r?{...y,b:lv(x)}:y)}for(const k of['sr-inf','sr-pub','sr-pend','sr-old'])localStorage.removeItem(k)},'Fiches ajoutées à la liste à valider.').then(reprise)
  else if(b.id==='tri')tri()
@@ -111,6 +118,7 @@ async function brancher(){
  db.collection('infos').onSnapshot(range2(A=>{pret=true;clearTimeout(t);I=A.filter(x=>!x.off);retire=A.filter(x=>x.off);tout();rl()},lireInfo),ko);
  db.collection('sorties').onSnapshot(range2(A=>{E=A.filter(x=>!x.off);tout()},lireSortie),ko);
  db.doc('config/signal').onSnapshot(x=>{const v=x.exists?tx(x.data().lien):'';gl=/^https:\/\/signal\.group\/#\S+$/.test(v)?v:'';if(document.activeElement!==$('glink'))$('glink').value=gl;infos()},()=>{});
+ db.doc('config/copie').onSnapshot(x=>{tache=x.exists?tx(x.data().tache):''},()=>{});
  // Le document « acces-relecteur » n'est lisible que par les contributeurs : sa présence ouvre l'espace relecteurs.
  db.collection('attente').onSnapshot(snap=>{relecteur=snap.docs.some(x=>x.id==='acces-relecteur');pend=snap.docs.filter(x=>x.id!=='acces-relecteur'&&!x.data().off).map(x=>{const o=x.data();return o.r?lireInfo(x.id,o):lireSortie(x.id,o)});pl();infos();show()},()=>{relecteur=false;infos();show()});
 }
