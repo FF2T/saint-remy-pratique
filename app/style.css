@@ -44,10 +44,11 @@ main{padding-block:22px 48px}
 .bd{display:inline-block;border:1.5px solid var(--main);border-radius:99px;padding:1px 11px;font-size:14px;font-weight:600;color:var(--main);justify-self:start}.bd.o{background:var(--main);color:var(--on)}.bd.c{border:1.5px dashed var(--hot);color:var(--hot)}button.bd{min-height:44px;padding:4px 16px}#leg{margin:14px 0;font-size:14px;color:var(--soft)}#leg summary{min-height:44px;display:flex;align-items:center;cursor:pointer;text-decoration:underline}#leg div{margin:0 0 8px}#it{margin-top:20px}#bar{position:sticky;top:47px;z-index:4;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;margin:10px -16px 0;border-bottom:1.5px solid var(--line);scrollbar-width:none}#bar button{flex:none;padding:6px 13px;font-size:15px}#il .old{border:0;background:none;color:var(--soft);text-decoration:underline;font-weight:500;padding:6px 4px}#il .re{padding:6px 14px;font-size:15px}
 
 form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px;margin:16px 0}form label{display:grid;gap:4px;font-weight:600}
-form input:not([type=checkbox]),form textarea,#sem,#txt{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:9px 12px;font-weight:400;font-size:16px}
+form input:not([type=checkbox]),form textarea,form select,#sem,#txt{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:9px 12px;font-weight:400;font-size:16px}
 form .f{grid-column:1/-1}form .c{display:flex;gap:18px;flex-wrap:wrap}form .c label{display:flex;align-items:center;gap:8px;min-height:44px}input[type=checkbox]{width:22px;height:22px;accent-color:var(--main)}
 .up{background:var(--card);border-radius:14px;padding:18px;margin-top:14px;display:grid;gap:10px}.up input{max-width:100%}
 .p{border-top:1.5px solid var(--line);padding:14px 0;display:grid;gap:8px}
+#cs:empty{display:none}#cs{background:var(--card);border-radius:12px;padding:12px 16px;margin-bottom:18px;font-weight:600}
 #txt{min-height:400px;line-height:1.5;resize:vertical}
 
 footer{background:var(--card);padding:22px 0 34px}dialog{border:0;border-radius:18px;padding:22px;width:min(560px,calc(100vw - 24px));background:var(--bg);color:var(--ink);max-height:86vh;overflow:auto}dialog::backdrop{background:#0008}
