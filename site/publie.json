@@ -2,6 +2,18 @@
  "maj": "2026-12-27",
  "infos": [
   {
+   "id": "attestations-garde",
+   "r": "Écoles",
+   "t": "Attestations fiscales de garde",
+   "l": [
+    "La mairie les envoie en février, à l'adresse mail du portail famille."
+   ],
+   "d": "2026-05-26",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "c",
+   "a": 0
+  },
+  {
    "id": "biodechets",
    "r": "Déchets",
    "t": "Biodéchets",
@@ -39,6 +51,19 @@
    "s": "Siom",
    "u": "https://www.siom.fr/2026/06/10/interruption-de-la-collecte-des-bornes-textiles-2/",
    "b": "o",
+   "a": 0
+  },
+  {
+   "id": "cafe-eglise",
+   "r": "Commerces",
+   "t": "Un café près de l'église",
+   "l": [
+    "Une terrasse est apparue près de l'ancienne halte-garderie. Un café serait en projet."
+   ],
+   "d": "2026-12-24",
+   "f": "2027-02-28",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "c",
    "a": 0
   },
   {
@@ -101,6 +126,19 @@
    "a": 0
   },
   {
+   "id": "cles-lac",
+   "r": "Perdu, trouvé",
+   "t": "Clés trouvées au lac",
+   "l": [
+    "Trouvées le 24 décembre. Elles devaient être déposées à la police municipale."
+   ],
+   "d": "2026-12-25",
+   "f": "2027-01-31",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "c",
+   "a": 0
+  },
+  {
    "id": "collecte-feries",
    "r": "Déchets",
    "t": "Collecte les jours fériés",
@@ -141,6 +179,19 @@
    "f": "2027-03-05",
    "s": "Affiche du collège, vue dans le groupe Signal Infos Saint Rémy",
    "b": "o",
+   "a": 0
+  },
+  {
+   "id": "internet-beausejour",
+   "r": "Réseaux",
+   "t": "Internet à Beauséjour",
+   "l": [
+    "Des coupures ont été signalées les 14 et 18 décembre. Rien vu depuis."
+   ],
+   "d": "2026-12-18",
+   "f": "2027-01-05",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "c",
    "a": 0
   },
   {
@@ -263,6 +314,33 @@
    "u": "https://france3-regions.franceinfo.fr/paris-ile-de-france/rer-b-la-reprise-du-trafic-entre-antony-et-le-guichet-reportee-les-usagers-devront-encore-patienter-3471980.html",
    "b": "o",
    "a": 1
+  },
+  {
+   "id": "rer-b-ete-2027",
+   "r": "Transports",
+   "t": "RER B l'été prochain",
+   "l": [
+    "Coupure annoncée entre Saint-Rémy et Massy du 17 juillet au 15 août."
+   ],
+   "d": "2026-12-02",
+   "f": "2027-08-15",
+   "s": "Presse, relayée dans le groupe Signal Infos Saint Rémy",
+   "b": "c",
+   "a": 0
+  },
+  {
+   "id": "rer-b-reprise",
+   "r": "Transports",
+   "t": "RER B : reprise début janvier au plus tôt ?",
+   "l": [
+    "C'est ce qu'un agent en gare aurait dit à un habitant le 23 décembre.",
+    "La RATP, elle, n'a donné aucune date."
+   ],
+   "d": "2026-12-23",
+   "f": "2027-01-10",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "c",
+   "a": 0
   },
   {
    "id": "sapins-2027",
