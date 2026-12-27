@@ -1,0 +1,14 @@
+{
+  "name": "saint-remy-pratique",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "construire": "node scripts/construire-recette.mjs",
+    "recette": "npm run construire && python3 -m http.server 4173 -d dist",
+    "secrets": "node scripts/verifier-secrets.mjs",
+    "test": "playwright test",
+    "prepare": "git config core.hooksPath .githooks || true"
+  },
+  "devDependencies": { "@playwright/test": "^1.49.0" }
+}

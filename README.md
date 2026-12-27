@@ -1,0 +1,43 @@
+# Saint-Rémy pratique
+
+Les infos pratiques de la ville, rangées par sujet. La discussion reste dans Signal.
+
+## Essayer la version de recette
+
+Il faut Node 22 et Python 3.
+
+```
+npm install
+npx playwright install chromium
+npm run recette
+```
+
+Ouvre ensuite http://localhost:4173. Les données sont fictives et reviennent à zéro à chaque rechargement. Ajoute `?lecteur` à l'adresse pour voir la page comme un habitant.
+
+`npm test` lance les 7 contrôles. `npm run secrets` cherche une clé, un lien de groupe ou un numéro de mobile. Il tourne aussi avant chaque commit.
+
+## Organisation
+
+- `app/` : la page qui tourne dans Claude, sans aucune donnée
+- `recette/` : le simulateur qui remplace Claude et la base
+- `scripts/` : construction de la recette et recherche de secrets
+- `tests/` : contrôles automatiques
+
+## Données
+
+Quatre collections : `infos`, `sorties`, `attente` (réservée aux relecteurs) et `config`.
+
+Une info : `r` rubrique, `t` titre, `l` lignes, `d` date de l'info, `f` date de fin, `s` source, `u` lien, `b` badge (`o` officiel, `h` confirmé, `c` à confirmer), `a` urgente, `off` retirée.
+
+Une sortie : `d` début, `f` fin, `h` heure, `t` titre, `l` lieu, `v` commune, `k` étiquettes (`g` gratuit, `e` enfants), `n` détail, `s` source, `u` lien.
+
+## Règles
+
+- Aucun message du groupe, nom d'habitant, numéro ou lien d'invitation dans ce dépôt.
+- Aucune fonction de discussion : ni commentaire, ni réponse.
+- Rien n'est publié sans validation humaine.
+
+## Limites connues
+
+- Le tri des messages et la lecture d'affiches se testent dans Claude. La recette renvoie une réponse simulée.
+- Hors de Claude, l'appli n'a ni vraie base ni comptes. Une version publique reste à écrire.

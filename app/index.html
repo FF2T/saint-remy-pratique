@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saint-Rémy pratique</title>
+<meta name="claude:search" content="Démo d'une appli locale qui range par rubrique les infos pratiques de Saint-Rémy-lès-Chevreuse : transports, déchets, écoles, commerces, services, sécurité, sorties. On cherche une info, on voit d'abord les infos à la une, puis des rubriques, avec leur âge et un badge officiel, confirmé ou à confirmer, on signale qu'elle est périmée. Un espace séparé, pour les relecteurs, trie des messages collés et prépare un récap. Style vert et ciel avec un paysage de vallée. Autres noms : infos locales, tableau d'affichage, appli de ville.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<header><div class="w"><h1>Saint-Rémy pratique</h1><p>Ce qui se dit en ville, rangé par sujet.</p></div>
+<svg viewBox="0 0 1000 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<path d="M0 78Q160 22 330 62T680 46T1000 70V130H0Z" fill="#8fc3a0"/>
+<g transform="translate(590 0)"><path d="M0 44V14h34v30z" fill="#e9dcc0"/><path d="M20 44V14h14v30z" fill="#cdbb95"/><path d="M-4 15 17-3 38 15z" fill="#a2452f"/><path d="M34 44V26h40v18z" fill="#dccba6"/><path d="M74 44V20h13v24z" fill="#e9dcc0"/><path d="M71 21l9-11 10 11z" fill="#a2452f"/><path d="M11 24h5v8h-5zM43 32h5v7h-5zM57 32h5v7h-5z" fill="#5b4a35"/></g>
+<path d="M0 96Q210 42 430 84T800 68T1000 88V130H0Z" fill="#3f8f5e"/>
+<g transform="translate(345 38)"><path d="M0 50V26h44v24z" fill="#efe5cf"/><path d="M-4 27 22 10 48 27z" fill="#8a4030"/><path d="M44 50V8h15v42z" fill="#dccba6"/><path d="M42 9 51.500-18 61 9z" fill="#4c5b66"/><path d="M49 18h5v8h-5zM10 34h5v9h-5zM26 34h5v9h-5z" fill="#5b4a35"/></g>
+<path d="M0 108Q260 84 520 102T1000 100V130H0Z" fill="#14492f"/>
+<g transform="translate(440 86)"><path d="M0 4Q0 0 6 0H176Q192 0 200 18H0z" fill="#f4f7f8"/><path d="M0 12H197L200 18H0z" fill="#3b7fc4"/><path d="M8 4h22v6H8zM38 4h22v6H38zM68 4h22v6H68zM98 4h22v6H98zM128 4h22v6h-22zM158 4h18l8 6h-26z" fill="#27424f"/></g>
+</svg></header>
+<nav><div class="w" role="tablist">
+<button role="tab" id="t-infos" data-v="infos">Infos</button><button role="tab" id="t-agenda" data-v="agenda">Sorties</button><button role="tab" id="t-recap" data-v="recap" class="rl">Ranger</button><button role="tab" id="t-proposer" data-v="proposer" class="rl">Ajouter une sortie</button><button id="ret" data-v="infos" class="rl">Quitter</button></div></nav>
+<main class="w">
+
+<section id="agenda" hidden><div id="filt">
+<label for="q" hidden>Chercher</label><input id="q" type="search" placeholder="Chercher un spectacle, un lieu, un village" aria-label="Chercher">
+<div class="row" id="when"></div><div class="row" id="what"></div></div>
+<div id="nowbox"><h2>En ce moment</h2><div id="now"></div></div>
+<h2 id="lt" style="margin:14px 0 12px">Les prochains rendez-vous</h2><div id="list"></div></section>
+
+<section id="infos"><input id="iq" type="search" placeholder="Poubelles, RER, pharmacie, mairie…" aria-label="Chercher une info"><div id="bar" hidden></div><h2 id="it"></h2><p class="s" id="is"></p><div id="il"></div><details id="leg"><summary>Que veulent dire les badges ?</summary><div><span class="bd o">Officiel</span> publié par l'organisme concerné</div><div><span class="bd">Confirmé</span> dit par plusieurs habitants ou vérifié par un relecteur</div><div><span class="bd c">À confirmer</span> une seule personne le dit, ou l'info a vieilli</div></details><h2 id="rt" style="margin-top:28px">Toutes les rubriques</h2><div id="rub"></div></section>
+
+<section id="proposer" hidden><h2>Ajouter une sortie</h2><p class="s">Une affiche vue dans Signal ou en ville ? Elle passe ensuite par la liste à valider.</p>
+<div class="up" id="upbox"><label for="photo"><b>Partir d'une affiche</b></label><p class="s">Choisis la photo d'une affiche. Claude la lit et remplit la fiche. Tu corriges avant d'envoyer.</p><input id="photo" type="file" accept="image/*"><p id="pm" role="status" class="s"></p></div>
+<form id="fo"><label class="f">Titre<input id="p-titre" required maxlength="120"></label><label>Date<input id="p-date" type="date" required></label><label>Heure<input id="p-heure" placeholder="20 h 30"></label><label>Lieu<input id="p-lieu" required></label><label>Commune<input id="p-ville" value="Saint-Rémy"></label><label class="f">Détails<textarea id="p-note" rows="3"></textarea></label><div class="f c"><label><input id="p-gratuit" type="checkbox">Gratuit</label><label><input id="p-enfants" type="checkbox">Pour les enfants</label></div><button class="go f">Envoyer à la validation</button></form>
+</section>
+
+<section id="recap" hidden><h2>Ranger des messages Signal</h2><p class="s">Colle les messages du jour. Claude garde les infos utiles, écarte les débats et retire les noms et les numéros.</p>
+<div class="up"><textarea id="brut" rows="7" aria-label="Messages à ranger" style="width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:10px 12px;font-size:16px">Les bacs jaunes ne sont pas passés dans mon quartier ce matin, vous aussi ?
+Le boucher fait -20 % sur les rôtis samedi.
+Franchement, ce projet de centre-ville, c'est n'importe quoi !
+Quelqu'un sait si la médiathèque est ouverte lundi ?
+Oui, elle rouvre lundi à 14 h.</textarea><p class="s">Messages inventés pour l'exemple.</p><div class="row"><button class="go" id="tri">Ranger ces messages</button></div><p id="tm" role="status" class="s"></p></div>
+<div class="up"><label for="glink"><b>Lien du groupe Signal</b></label><p class="s">Il ouvre Signal depuis le bouton « Réagir dans Signal ». Il est visible par toute personne qui a accès à la page.</p><input id="glink" type="url" placeholder="https://signal.group/#…" style="width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:9px 12px"></div><h2 style="margin-top:30px">À valider</h2><p class="s">Rien n'est publié sans un accord humain. La liste est commune à tous les relecteurs.</p><p id="rep" hidden style="margin:12px 0"><button id="repb"></button></p><div id="pl"></div><div id="retb" hidden><h2 style="margin-top:30px">Infos retirées</h2><div id="ret2"></div></div><div style="height:30px"></div><h2>Le récap à coller dans Signal</h2><p class="s">Il se construit seul à partir de l'agenda. Tu peux le modifier avant de le copier.</p>
+<div class="row" style="margin:14px 0"><select id="sem" aria-label="Semaine du récap" style="flex:1 1 220px"></select><button class="go" id="cp">Copier le récap</button></div><textarea id="txt" aria-label="Texte du récap"></textarea></section>
+</main>
+
+<footer><div class="w s"><p><b>Démo personnelle, sans lien avec la mairie.</b> Infos relevées sur les sites publics, les affiches et le groupe des habitants, sans aucun nom. Vérifie avant de te déplacer.</p><p id="fr" style="margin-top:12px">Une question ou une info à partager ? Écris dans le groupe Signal, elle sera rangée ici.</p><p style="margin-top:12px"><button data-v="recap" id="rel">Espace relecteurs</button></p></div></footer>
+<dialog id="dlg" aria-labelledby="dh"></dialog><div id="toast" role="status" hidden></div>
+
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

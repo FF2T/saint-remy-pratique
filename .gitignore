@@ -1,0 +1,11 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.env*
+*.key
+*.pem
+# Données réelles et messages du groupe
+donnees/
+exports/
+.DS_Store
