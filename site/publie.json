@@ -67,7 +67,7 @@
    ],
    "d": "2026-12-16",
    "f": "2027-03-05",
-   "s": "Affiche du forum",
+   "s": "Affiche du collège, vue dans le groupe Signal Infos Saint Rémy",
    "b": "o",
    "a": 0
   },
@@ -124,7 +124,7 @@
    ],
    "d": "2026-12-22",
    "f": "2027-01-02",
-   "s": "Affiche de la pharmacie",
+   "s": "Affiche de la pharmacie, vue dans le groupe Signal Infos Saint Rémy",
    "b": "o",
    "a": 0
   },
@@ -234,7 +234,7 @@
    "l": "Orite des mots, librairie-café",
    "v": "Saint-Rémy",
    "n": "Rencontre avec une sophrologue.",
-   "s": "Affiche de la librairie"
+   "s": "Affiche de la librairie, vue dans le groupe Signal Infos Saint Rémy"
   },
   {
    "id": "cine-elio",
@@ -335,7 +335,7 @@
    "l": "Orite des mots, librairie-café",
    "v": "Saint-Rémy",
    "n": "Avec une écrivaine et photographe.",
-   "s": "Affiche de la librairie"
+   "s": "Affiche de la librairie, vue dans le groupe Signal Infos Saint Rémy"
   },
   {
    "id": "fabrique-a-souvenirs",
@@ -448,7 +448,7 @@
    "v": "Saint-Rémy",
    "k": "e",
    "n": "3 à 6 ans le matin, 7 à 10 ans l'après-midi.",
-   "s": "Affiche de la librairie"
+   "s": "Affiche de la librairie, vue dans le groupe Signal Infos Saint Rémy"
   },
   {
    "id": "quatre-maisons",

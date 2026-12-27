@@ -43,6 +43,7 @@ Une sortie : `d` début, `f` fin, `h` heure, `t` titre, `l` lieu, `v` commune, `
 - Aucun message du groupe, nom d'habitant, numéro ou lien d'invitation dans ce dépôt.
 - Aucune fonction de discussion : ni commentaire, ni réponse.
 - Rien n'est publié sans validation humaine.
+- Chaque fiche cite sa source, avec un lien si elle est officielle. Ce qui vient du groupe porte « Groupe Signal Infos Saint Rémy », sans nom ni lien d'invitation.
 - Les agents écrivent seulement dans `attente`. Une fiche refusée y reste, masquée (`off`), pour ne pas revenir.
 
 ## Limites connues
