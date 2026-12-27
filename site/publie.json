@@ -1,0 +1,538 @@
+{
+ "maj": "2026-12-27",
+ "infos": [
+  {
+   "id": "biodechets",
+   "r": "Déchets",
+   "t": "Biodéchets",
+   "l": [
+    "Collecte le mercredi à Saint-Rémy et à Chevreuse."
+   ],
+   "d": "2026-12-27",
+   "s": "Siom",
+   "u": "https://www.siom.fr/infos-pratiques/jours-et-points-de-collecte/",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "bornes-textiles",
+   "r": "Déchets",
+   "t": "Bornes à textiles : collecte suspendue",
+   "l": [
+    "Garde tes vêtements chez toi et ne dépose rien au pied des bornes.",
+    "Aucune date de reprise annoncée."
+   ],
+   "d": "2026-12-27",
+   "s": "Siom",
+   "u": "https://www.siom.fr/2026/06/10/interruption-de-la-collecte-des-bornes-textiles-2/",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "collecte-feries",
+   "r": "Déchets",
+   "t": "Collecte les jours fériés",
+   "l": [
+    "Les camions passent toute l'année, sauf le 1er mai.",
+    "Le site du Siom donne les jours de passage rue par rue."
+   ],
+   "d": "2026-12-27",
+   "s": "Siom",
+   "u": "https://www.siom.fr/infos-pratiques/jours-et-points-de-collecte/",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "collecte-jour-de-lan",
+   "r": "Déchets",
+   "t": "Collecte du jour de l'An",
+   "l": [
+    "La collecte est assurée.",
+    "La déchèterie de Villejust ferme à 16 h 30 le 31 décembre. Tous les sites sont fermés le 1er janvier."
+   ],
+   "d": "2026-12-24",
+   "f": "2027-01-01",
+   "s": "Siom",
+   "u": "https://www.siom.fr/",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "forum-metiers",
+   "r": "Écoles",
+   "t": "Forum des métiers au collège Coubertin",
+   "l": [
+    "Vendredi 5 mars, 13 h 30 à 16 h 10, à Chevreuse.",
+    "Les professionnels, artisans et commerçants sont invités à présenter leur métier aux élèves de 3e."
+   ],
+   "d": "2026-12-16",
+   "f": "2027-03-05",
+   "s": "Affiche du forum",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "mairie-horaires",
+   "r": "Services",
+   "t": "Mairie",
+   "l": [
+    "Lundi à vendredi : 8 h 30 à 12 h et 13 h 15 à 17 h. Fermée le mardi après-midi.",
+    "Téléphone : 01 30 47 05 00."
+   ],
+   "d": "2026-12-26",
+   "s": "Site de la mairie",
+   "u": "https://www.ville-st-remy-chevreuse.fr/nous-contacter/",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "parkings-chantier",
+   "r": "Transports",
+   "t": "Parkings du Prieuré et de l'Yvette",
+   "l": [
+    "Fermés en semaine en janvier, à cause du chantier. Ouverts le week-end."
+   ],
+   "d": "2026-12-14",
+   "f": "2027-01-31",
+   "s": "Ville de Saint-Rémy",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "pharmacie-centre",
+   "r": "Services",
+   "t": "Pharmacie du centre",
+   "l": [
+    "Lundi à vendredi : 8 h 30 à 13 h et 14 h à 19 h 30.",
+    "Samedi : 8 h 30 à 13 h et 14 h à 19 h.",
+    "Fermeture à 18 h le 31 décembre."
+   ],
+   "d": "2026-12-22",
+   "f": "2027-01-02",
+   "s": "Affiche de la pharmacie",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "rer-b-coupure",
+   "r": "Transports",
+   "t": "RER B coupé entre Antony et Le Guichet",
+   "l": [
+    "Des trains circulent entre Saint-Rémy et Le Guichet, environ toutes les 20 minutes.",
+    "Bus de remplacement entre Le Guichet et La Croix-de-Berny, via Massy-Palaiseau.",
+    "Orlyval est ouvert aux abonnés Navigo depuis Antony, sans supplément.",
+    "Aucune date de reprise annoncée."
+   ],
+   "d": "2026-12-23",
+   "s": "Blog officiel de la ligne",
+   "u": "https://maligneb.fr/rer-b-perturbations-incendie-massy-palaiseau/",
+   "b": "o",
+   "a": 1
+  },
+  {
+   "id": "sapins-2027",
+   "r": "Déchets",
+   "t": "Que faire de son sapin",
+   "l": [
+    "Le Siom a publié ses consignes de collecte. Dates à lire sur son site."
+   ],
+   "d": "2026-12-21",
+   "f": "2027-01-31",
+   "s": "Siom",
+   "u": "https://www.siom.fr/2026/12/21/collecte-des-sapins-2027/",
+   "b": "o",
+   "a": 0
+  }
+ ],
+ "sorties": [
+  {
+   "id": "a-vos-des",
+   "d": "2027-01-24",
+   "h": "10 h",
+   "t": "À vos dés, prêts… contez !",
+   "l": "Ancienne mairie, 1 rue Ditte",
+   "v": "Saint-Rémy",
+   "k": "g",
+   "n": "Nuits de la lecture.",
+   "s": "Oazis",
+   "u": "https://oazis.app/evenements/a-vos-des-prets-contez"
+  },
+  {
+   "id": "allaitement-fevrier",
+   "d": "2027-02-02",
+   "h": "17 h 30 à 19 h",
+   "t": "Atelier allaitement",
+   "l": "L'Envol",
+   "v": "Saint-Rémy",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/atelier-allaitement-du-17-mars-3-2/"
+  },
+  {
+   "id": "atelier-couture",
+   "d": "2027-01-20",
+   "h": "Après-midi",
+   "t": "Atelier couture",
+   "l": "Orite des mots, librairie-café",
+   "v": "Saint-Rémy",
+   "k": "e",
+   "n": "Nuits de la lecture. Habiller son doudou et créer son histoire. Heure exacte à confirmer.",
+   "s": "Affiche de la librairie"
+  },
+  {
+   "id": "aventures-de-noel",
+   "d": "2026-11-25",
+   "f": "2026-12-30",
+   "t": "Les Aventures de Noël",
+   "l": "La Chouette",
+   "v": "Cernay",
+   "n": "Jours et horaires sur le site.",
+   "s": "Destination Yvelines",
+   "u": "https://www.destination-yvelines.fr/evenement/les-aventures-de-noel/"
+  },
+  {
+   "id": "aventuriers-de-minuit",
+   "d": "2027-02-27",
+   "h": "20 h 30",
+   "t": "Les Aventuriers de minuit",
+   "l": "Théâtre Raymond-Devos",
+   "v": "Saint-Rémy",
+   "n": "Comédie policière avec Jules Verne et Conan Doyle. Sur billetterie.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/les-aventuriers-de-minuit/"
+  },
+  {
+   "id": "cabaret-chevreuse",
+   "d": "2027-02-26",
+   "h": "20 h 30 à 22 h 30",
+   "t": "Le plus grand cabaret de Chevreuse",
+   "l": "Théâtre Michel Audiard",
+   "v": "Chevreuse",
+   "n": "Spectacle.",
+   "s": "Mairie de Chevreuse",
+   "u": "https://www.chevreuse.fr/agenda/971-spectacle-le-plus-grand-cabaret-de-chevreuse"
+  },
+  {
+   "id": "cafe-sophro",
+   "d": "2027-01-13",
+   "h": "18 h 30",
+   "t": "Café sophro",
+   "l": "Orite des mots, librairie-café",
+   "v": "Saint-Rémy",
+   "n": "Rencontre avec une sophrologue.",
+   "s": "Affiche de la librairie"
+  },
+  {
+   "id": "cine-elio",
+   "d": "2027-02-16",
+   "h": "14 h 30",
+   "t": "Ciné : Élio",
+   "l": "Espace Jean Racine",
+   "v": "Saint-Rémy",
+   "k": "ge",
+   "n": "Transport gratuit sur demande au CCAS.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/cine-linterg-tous-en-scene-2/"
+  },
+  {
+   "id": "conference-inegalites",
+   "d": "2027-03-09",
+   "h": "20 h 30",
+   "t": "Conférence : inégalités et cohésion sociale",
+   "l": "Espace Jean Racine",
+   "v": "Saint-Rémy",
+   "k": "g",
+   "n": "Avec le sociologue Camille Peugny.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/creusement-des-inegalites-et-cohesion-sociale/"
+  },
+  {
+   "id": "decafeines",
+   "d": "2027-01-29",
+   "h": "20 h 30",
+   "t": "Les Décaféinés : Les 2 derniers amis du monde",
+   "l": "Théâtre Raymond-Devos",
+   "v": "Saint-Rémy",
+   "n": "Humour. À partir de 27,50 €.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/les-decafeines/"
+  },
+  {
+   "id": "dix-voix",
+   "d": "2027-01-24",
+   "h": "14 h",
+   "t": "Une histoire à dix voix !",
+   "l": "Ancienne mairie, 1 rue Ditte",
+   "v": "Saint-Rémy",
+   "k": "g",
+   "n": "Nuits de la lecture.",
+   "s": "Oazis",
+   "u": "https://oazis.app/evenements/une-histoire-a-dix-voix"
+  },
+  {
+   "id": "enfance-mots-chansons",
+   "d": "2027-01-22",
+   "h": "19 h 30",
+   "t": "L'enfance au fil des mots et des chansons",
+   "l": "Ancienne mairie, 1 rue Ditte",
+   "v": "Saint-Rémy",
+   "k": "g",
+   "n": "Nuits de la lecture.",
+   "s": "Oazis",
+   "u": "https://oazis.app/evenements/l-enfance-au-fil-des-mots-et-des-chansons"
+  },
+  {
+   "id": "entre-les-mondes",
+   "d": "2026-04-04",
+   "f": "2027-03-28",
+   "t": "Entre les Mondes",
+   "l": "Musée Gratoloup",
+   "v": "Chevreuse",
+   "n": "Exposition d'art contemporain.",
+   "s": "Destination Yvelines",
+   "u": "https://www.destination-yvelines.fr/evenement/exposition-entre-les-mondes-a-chevreuse/"
+  },
+  {
+   "id": "epreuves-de-lumiere",
+   "d": "2026-07-04",
+   "f": "2027-01-03",
+   "t": "Épreuves de lumière",
+   "l": "Petit Moulin des Vaux de Cernay",
+   "v": "Cernay",
+   "n": "Exposition.",
+   "s": "Destination Yvelines",
+   "u": "https://www.destination-yvelines.fr/evenement/exposition-epreuves-de-lumiere/"
+  },
+  {
+   "id": "expo-arc",
+   "d": "2027-01-23",
+   "f": "2027-01-31",
+   "t": "Exposition de l'ARC",
+   "l": "Séchoir à Peaux",
+   "v": "Chevreuse",
+   "s": "Mairie de Chevreuse",
+   "u": "https://www.chevreuse.fr/agenda/973-exposition-de-larc"
+  },
+  {
+   "id": "expo-ecriture",
+   "d": "2027-01-16",
+   "h": "18 h 30",
+   "t": "Nouvelle exposition et initiation à l'écriture",
+   "l": "Orite des mots, librairie-café",
+   "v": "Saint-Rémy",
+   "n": "Avec une écrivaine et photographe.",
+   "s": "Affiche de la librairie"
+  },
+  {
+   "id": "fabrique-a-souvenirs",
+   "d": "2027-01-20",
+   "h": "19 h 30 à 21 h",
+   "t": "Fabrique à souvenirs",
+   "l": "Ancienne mairie, 1 rue Ditte",
+   "v": "Saint-Rémy",
+   "k": "g",
+   "n": "Nuits de la lecture.",
+   "s": "Oazis",
+   "u": "https://oazis.app/evenements/fabrique-a-souvenirs"
+  },
+  {
+   "id": "galette-seniors",
+   "d": "2027-01-19",
+   "h": "14 h à 17 h",
+   "t": "Galette des rois des seniors",
+   "l": "Espace Jean Racine",
+   "v": "Saint-Rémy",
+   "n": "Inscription obligatoire au 01 30 47 48 40.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/galette-des-rois-des-seniors-27/"
+  },
+  {
+   "id": "grande-vadrouille",
+   "d": "2027-01-05",
+   "h": "14 h 30",
+   "t": "Ciné seniors : La Grande Vadrouille",
+   "l": "Espace Jean Racine",
+   "v": "Saint-Rémy",
+   "k": "g",
+   "n": "Transport gratuit sur demande au CCAS, 01 30 47 48 40.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/cine-seniors-la-grande-vadrouille/"
+  },
+  {
+   "id": "kogis",
+   "d": "2027-01-27",
+   "h": "20 h 30",
+   "t": "Ciné-débat : Kogis, ensemble pour soigner la terre",
+   "l": "Espace Jean Racine",
+   "v": "Saint-Rémy",
+   "k": "g",
+   "n": "Libre participation.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/cine-debat-lurbanisation-des-terres-agricoles-2-3/"
+  },
+  {
+   "id": "lecture-atelier-creatif",
+   "d": "2027-01-20",
+   "h": "Matin",
+   "t": "Lecture et atelier créatif",
+   "l": "Orite des mots, librairie-café",
+   "v": "Saint-Rémy",
+   "k": "e",
+   "n": "Nuits de la lecture. Heure exacte à confirmer.",
+   "s": "Affiche de la librairie"
+  },
+  {
+   "id": "maquettes",
+   "d": "2027-01-08",
+   "f": "2027-02-06",
+   "h": "10 h à 18 h",
+   "t": "Maquettes en miniatures",
+   "l": "Espace Roxane",
+   "v": "Chevreuse",
+   "n": "Exposition.",
+   "s": "Mairie de Chevreuse",
+   "u": "https://www.chevreuse.fr/agenda/928-exposition-maquettes-en-miniatures"
+  },
+  {
+   "id": "mariage-et-chatiment",
+   "d": "2027-01-17",
+   "t": "Mariage et châtiment",
+   "l": "MLC de Saint-Rémy",
+   "v": "Saint-Rémy",
+   "n": "Spectacle. Heure, salle et réservation à voir avec la MLC.",
+   "s": "MLC",
+   "u": "https://www.mlcstremy.org/"
+  },
+  {
+   "id": "musee-lumiere",
+   "d": "2027-01-30",
+   "h": "15 h",
+   "t": "Visite du musée de la Lumière",
+   "l": "Sciences ACO, rue Ampère",
+   "v": "Orsay",
+   "n": "5 € adhérent, 10 € non adhérent. Inscription obligatoire à l'Office du patrimoine, 01 30 52 22 49.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/visite-du-musee-de-la-lumiere-a-orsay/"
+  },
+  {
+   "id": "noel-breteuil",
+   "d": "2026-12-05",
+   "f": "2027-01-03",
+   "t": "Noël au château de Breteuil",
+   "l": "Château de Breteuil",
+   "v": "Choisel",
+   "n": "Animations de Noël au château.",
+   "s": "Destination Yvelines",
+   "u": "https://www.destination-yvelines.fr/evenement/noel-au-chateau-de-breteuil/"
+  },
+  {
+   "id": "philozart",
+   "d": "2027-01-27",
+   "h": "10 h 15 et 16 h 15",
+   "t": "Atelier PhiloZ'Art : le courage",
+   "l": "Orite des mots, librairie-café",
+   "v": "Saint-Rémy",
+   "k": "e",
+   "n": "3 à 6 ans le matin, 7 à 10 ans l'après-midi.",
+   "s": "Affiche de la librairie"
+  },
+  {
+   "id": "quatre-maisons",
+   "d": "2027-01-23",
+   "h": "17 h à 17 h 25",
+   "t": "Les quatre maisons",
+   "l": "Espace Roxane",
+   "v": "Chevreuse",
+   "n": "Spectacle.",
+   "s": "Mairie de Chevreuse",
+   "u": "https://www.chevreuse.fr/agenda/967-spectacle-les-quatre-maisons"
+  },
+  {
+   "id": "revue-renaissance",
+   "d": "2026-09-25",
+   "f": "2026-12-27",
+   "t": "La Revue, Renaissance",
+   "l": "La Chouette",
+   "v": "Cernay",
+   "n": "Dernier jour le 27 décembre. Horaires sur le site.",
+   "s": "Destination Yvelines",
+   "u": "https://www.destination-yvelines.fr/evenement/spectacle-la-revue-renaissance/"
+  },
+  {
+   "id": "sapin-des-clowns",
+   "d": "2026-12-12",
+   "f": "2027-01-03",
+   "t": "Le Sapin des clowns",
+   "l": "Maison-Musée Raymond Devos",
+   "v": "Saint-Rémy",
+   "n": "Goûter, dédicaces et tombola selon les jours.",
+   "s": "Destination Yvelines",
+   "u": "https://www.destination-yvelines.fr/evenement/le-sapin-des-clowns/"
+  },
+  {
+   "id": "soiree-pyjama",
+   "d": "2027-01-23",
+   "h": "Dès 16 h",
+   "t": "Soirée pyjama",
+   "l": "Orite des mots, librairie-café",
+   "v": "Saint-Rémy",
+   "k": "e",
+   "n": "Pour les petits, puis les plus grands le soir. Horaires à confirmer.",
+   "s": "Affiche de la librairie"
+  },
+  {
+   "id": "solo-de-piano",
+   "d": "2027-01-31",
+   "h": "17 h à 19 h",
+   "t": "Dimanche en musique : solo de piano",
+   "l": "Séchoir à Peaux",
+   "v": "Chevreuse",
+   "n": "Concert.",
+   "s": "Mairie de Chevreuse",
+   "u": "https://www.chevreuse.fr/agenda/972-dimanche-en-musique-solo-de-piano"
+  },
+  {
+   "id": "sophie-forte",
+   "d": "2027-01-22",
+   "h": "17 h 30",
+   "t": "Rencontre et dédicace de Sophie Forte",
+   "l": "Orite des mots, librairie-café",
+   "v": "Saint-Rémy",
+   "n": "Nuits de la lecture.",
+   "s": "Affiche de la librairie"
+  },
+  {
+   "id": "sortant-de-lecole",
+   "d": "2027-01-22",
+   "h": "16 h 30",
+   "t": "En sortant de l'école…",
+   "l": "Ancienne mairie, 1 rue Ditte",
+   "v": "Saint-Rémy",
+   "k": "ge",
+   "n": "Nuits de la lecture.",
+   "s": "Oazis",
+   "u": "https://oazis.app/evenements/en-sortant-de-l-ecole-saint-remy-les-chevreuse"
+  },
+  {
+   "id": "turlututu",
+   "d": "2027-01-31",
+   "h": "10 h 30, 15 h 30, 17 h",
+   "t": "Turlututu la tortue",
+   "l": "Théâtre Raymond-Devos",
+   "v": "Saint-Rémy",
+   "k": "e",
+   "n": "Conte et comptines signées, avec un atelier de 30 minutes. Sur billetterie.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/turlututu-la-tortue/"
+  },
+  {
+   "id": "voeux-du-maire",
+   "d": "2027-01-13",
+   "h": "19 h",
+   "t": "Vœux du maire",
+   "l": "Espace Jean Racine",
+   "v": "Saint-Rémy",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/ceremonie-des-voeux-du-maire-2027-2/"
+  }
+ ]
+}

@@ -6,6 +6,7 @@
   "scripts": {
     "construire": "node scripts/construire-recette.mjs",
     "recette": "npm run construire && python3 -m http.server 4173 -d dist",
+    "site": "node scripts/construire-site.mjs && python3 -m http.server 4174 -d dist-site",
     "secrets": "node scripts/verifier-secrets.mjs",
     "test": "playwright test",
     "prepare": "git config core.hooksPath .githooks || true"

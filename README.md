@@ -14,14 +14,21 @@ npm run recette
 
 Ouvre ensuite http://localhost:4173. Les données sont fictives et reviennent à zéro à chaque rechargement. Ajoute `?lecteur` à l'adresse pour voir la page comme un habitant.
 
-`npm test` lance les 7 contrôles. `npm run secrets` cherche une clé, un lien de groupe ou un numéro de mobile. Il tourne aussi avant chaque commit.
+`npm test` lance tous les contrôles, recette et site public. `npm run secrets` cherche une clé, un lien de groupe ou un numéro de mobile. Il tourne aussi avant chaque commit.
 
 ## Organisation
 
 - `app/` : la page qui tourne dans Claude, sans aucune donnée
 - `recette/` : le simulateur qui remplace Claude et la base
 - `scripts/` : construction de la recette et recherche de secrets
+- `site/` : ce que le site public ajoute, avec `publie.json`, la copie des infos validées
 - `tests/` : contrôles automatiques
+
+## Site public
+
+https://ff2t.github.io/saint-remy-pratique/
+
+Il est en lecture seule et ne demande aucun compte. `scripts/exporter-public.mjs` prépare `site/publie.json` à partir de la base : seules les infos au badge « Officiel » et les sorties en font partie. Ce qui vient des habitants reste dans Claude. Chaque envoi sur `main` le remet en ligne si les contrôles passent.
 
 ## Données
 
@@ -36,8 +43,9 @@ Une sortie : `d` début, `f` fin, `h` heure, `t` titre, `l` lieu, `v` commune, `
 - Aucun message du groupe, nom d'habitant, numéro ou lien d'invitation dans ce dépôt.
 - Aucune fonction de discussion : ni commentaire, ni réponse.
 - Rien n'est publié sans validation humaine.
+- Les agents écrivent seulement dans `attente`. Une fiche refusée y reste, masquée (`off`), pour ne pas revenir.
 
 ## Limites connues
 
 - Le tri des messages et la lecture d'affiches se testent dans Claude. La recette renvoie une réponse simulée.
-- Hors de Claude, l'appli n'a ni vraie base ni comptes. Une version publique reste à écrire.
+- Le site public est une copie : une info validée dans Claude n'y arrive qu'à l'export suivant.

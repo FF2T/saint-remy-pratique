@@ -1,6 +1,7 @@
 name: Recette
 on: [push, pull_request]
 permissions: { contents: read }
+concurrency: { group: "recette-${{ github.ref }}", cancel-in-progress: false }
 jobs:
   recette:
     runs-on: ubuntu-latest
@@ -12,3 +13,17 @@ jobs:
       - run: npm run secrets
       - run: npx playwright install --with-deps chromium
       - run: npm test
+      - run: node scripts/construire-site.mjs
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        with: { path: dist-site }
+  # Met le site public en ligne, seulement si tous les contrôles passent.
+  mise-en-ligne:
+    needs: recette
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
