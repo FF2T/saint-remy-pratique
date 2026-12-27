@@ -8,7 +8,7 @@ const url='https://ff2t.github.io/saint-remy-pratique/',desc='Transports, déche
 writeFileSync(D+'/index.html',change(readFileSync('app/index.html','utf8'),[
  [/<meta name="claude:search"[^>]*>/,`<meta name="description" content="${desc}"><meta name="robots" content="noindex"><meta property="og:title" content="Saint-Rémy pratique"><meta property="og:description" content="${desc}"><meta property="og:url" content="${url}"><meta property="og:type" content="website">`],
  [/<link href="https:\/\/fonts[^>]*>/,'<link rel="stylesheet" href="polices/polices.css">'],
- ['</head>','<style>#il .inf>.row:last-child{display:none}</style></head>'],
+ ['</head>','<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-180.png"><meta name="apple-mobile-web-app-title" content="Saint-Rémy"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#bfe1ec"><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#16323d"><style>#il .inf>.row:last-child{display:none}</style></head>'],
  ["Ce qui se dit en ville, rangé par sujet.",`Site d'habitants, mis à jour le ${maj.replace(/ \d{4}$/,'')}.`],
  ['Démo personnelle, sans lien avec la mairie.','Site personnel, sans lien avec la mairie.'],
  [/<p id="fr"[^>]*>.*?<\/p>/,`<p id="fr" style="margin-top:12px">Dernière mise à jour : ${maj}.</p>`],

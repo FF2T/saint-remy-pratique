@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Saint-Rémy pratique</title>
 <meta name="claude:search" content="Démo d'une appli locale qui range par rubrique les infos pratiques de Saint-Rémy-lès-Chevreuse : transports, déchets, écoles, commerces, services, sécurité, sorties. On cherche une info, on voit d'abord les infos à la une, puis des rubriques, avec leur âge et un badge officiel, confirmé ou à confirmer, on signale qu'elle est périmée. Un espace séparé, pour les relecteurs, trie des messages collés et prépare un récap. Style vert et ciel avec un paysage de vallée. Autres noms : infos locales, tableau d'affichage, appli de ville.">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
 <g transform="translate(440 86)"><path d="M0 4Q0 0 6 0H176Q192 0 200 18H0z" fill="#f4f7f8"/><path d="M0 12H197L200 18H0z" fill="#3b7fc4"/><path d="M8 4h22v6H8zM38 4h22v6H38zM68 4h22v6H68zM98 4h22v6H98zM128 4h22v6h-22zM158 4h18l8 6h-26z" fill="#27424f"/></g>
 </svg></header>
 <nav><div class="w" role="tablist">
-<button role="tab" id="t-infos" data-v="infos">Infos</button><button role="tab" id="t-agenda" data-v="agenda">Sorties</button><button role="tab" id="t-recap" data-v="recap" class="rl">Ranger</button><button role="tab" id="t-proposer" data-v="proposer" class="rl">Ajouter</button><button id="ret" data-v="infos" class="rl">Quitter</button></div></nav>
+<button role="tab" id="t-infos" data-v="infos">Infos</button><button role="tab" id="t-agenda" data-v="agenda">Sorties</button><button role="tab" id="t-recap" data-v="recap" class="rl">Valider</button><button role="tab" id="t-proposer" data-v="proposer" class="rl">Ajouter</button><button id="ret" data-v="infos" class="rl">Quitter</button></div></nav>
 <main class="w"><p id="cs" role="status"></p>
 
 <section id="agenda" hidden><div id="filt">
@@ -33,14 +33,15 @@
 <form id="fo" hidden><label class="f">Titre<input id="p-titre" required maxlength="120"></label><label>Date<input id="p-date" type="date" required></label><label>Heure<input id="p-heure" placeholder="20 h 30"></label><label>Lieu<input id="p-lieu" required></label><label>Commune<input id="p-ville" value="Saint-Rémy"></label><label class="f">Détails<textarea id="p-note" rows="3"></textarea></label><div class="f c"><label><input id="p-gratuit" type="checkbox">Gratuit</label><label><input id="p-enfants" type="checkbox">Pour les enfants</label></div><div class="row f"><button class="go" value="pub">Publier</button><button value="att">Mettre à valider</button></div></form>
 </section>
 
-<section id="recap" hidden><h2>Ranger des messages Signal</h2><p class="s">Colle les messages du jour. Claude garde les infos utiles, écarte les débats et retire les noms et les numéros.</p>
+<section id="recap" hidden><h2>À valider</h2><p class="s">Rien n'est publié sans un accord humain. La liste est commune à tous les relecteurs.</p><p id="rep" hidden style="margin:12px 0"><button id="repb"></button></p><div id="pl"></div><div id="retb" hidden><h2 style="margin-top:30px">Infos retirées</h2><div id="ret2"></div></div><div style="height:30px"></div><h2 style="margin-top:36px">Ranger des messages Signal</h2><p class="s">Colle les messages du jour. Claude garde les infos utiles, écarte les débats et retire les noms et les numéros.</p>
 <div class="up"><textarea id="brut" rows="7" aria-label="Messages à ranger" style="width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:10px 12px;font-size:16px">Les bacs jaunes ne sont pas passés dans mon quartier ce matin, vous aussi ?
 Le boucher fait -20 % sur les rôtis samedi.
 Franchement, ce projet de centre-ville, c'est n'importe quoi !
 Quelqu'un sait si la médiathèque est ouverte lundi ?
 Oui, elle rouvre lundi à 14 h.</textarea><p class="s">Messages inventés pour l'exemple.</p><div class="row"><button class="go" id="tri">Ranger ces messages</button></div><p id="tm" role="status" class="s"></p></div>
-<div class="up"><label for="glink"><b>Lien du groupe Signal</b></label><p class="s">Il ouvre Signal depuis le bouton « Réagir dans Signal ». Il est visible par toute personne qui a accès à la page.</p><input id="glink" type="url" placeholder="https://signal.group/#…" style="width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:9px 12px"></div><h2 style="margin-top:30px">À valider</h2><p class="s">Rien n'est publié sans un accord humain. La liste est commune à tous les relecteurs.</p><p id="rep" hidden style="margin:12px 0"><button id="repb"></button></p><div id="pl"></div><div id="retb" hidden><h2 style="margin-top:30px">Infos retirées</h2><div id="ret2"></div></div><div style="height:30px"></div><h2>Le récap à coller dans Signal</h2><p class="s">Il se construit seul à partir de l'agenda et des infos. La fin demande au groupe de confirmer les infos non vérifiées. Tu peux le modifier avant de le copier.</p>
-<div class="row" style="margin:14px 0"><select id="sem" aria-label="Semaine du récap" style="flex:1 1 220px"></select><button class="go" id="cp">Copier le récap</button></div><textarea id="txt" aria-label="Texte du récap"></textarea></section>
+<h2 style="margin-top:36px">Le récap à coller dans Signal</h2><p class="s">Il se construit seul à partir de l'agenda et des infos. La fin demande au groupe de confirmer les infos non vérifiées. Tu peux le modifier avant de le copier.</p>
+<div class="row" style="margin:14px 0"><select id="sem" aria-label="Semaine du récap" style="flex:1 1 220px"></select><button class="go" id="cp">Copier le récap</button></div><textarea id="txt" aria-label="Texte du récap"></textarea>
+<div class="up"><label for="glink"><b>Lien du groupe Signal</b></label><p class="s">Il ouvre Signal depuis le bouton « Réagir dans Signal ». Il est visible par toute personne qui a accès à la page.</p><input id="glink" type="url" placeholder="https://signal.group/#…" style="width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:9px 12px"></div></section>
 </main>
 
 <footer><div class="w s"><p><b>Démo personnelle, sans lien avec la mairie.</b> Infos relevées sur les sites publics, les affiches et le groupe des habitants, sans aucun nom. Vérifie avant de te déplacer.</p><p id="fr" style="margin-top:12px">Une question ou une info à partager ? Écris dans le groupe Signal, elle sera rangée ici.</p><p style="margin-top:12px"><button data-v="recap" id="rel">Espace relecteurs</button></p></div></footer>
