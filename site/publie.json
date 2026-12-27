@@ -42,6 +42,23 @@
    "a": 0
   },
   {
+   "id": "cambriolages-conseils-mairie",
+   "r": "Sécurité",
+   "t": "Cambriolages : les conseils de la mairie",
+   "l": [
+    "Plusieurs habitants ont signalé des cambriolages à la mairie.",
+    "En cas de cambriolage : appelez le 17, ne touchez à rien et n'entrez pas si quelqu'un peut encore être à l'intérieur.",
+    "Portez plainte, puis prévenez votre assurance.",
+    "Un caillou, une ficelle ou un fil inhabituel sur une porte ou un portail peut servir de repère : retirez-le et signalez-le à la gendarmerie."
+   ],
+   "d": "2026-12-27",
+   "f": "2027-02-28",
+   "s": "Site de la mairie",
+   "u": "https://www.ville-st-remy-chevreuse.fr/actualite/contre-les-cambriolages-ayez-les-bons-reflexes/",
+   "b": "o",
+   "a": 0
+  },
+  {
    "id": "cambriolages-dec-2026",
    "r": "Sécurité",
    "t": "Cambriolages signalés dans plusieurs quartiers",
