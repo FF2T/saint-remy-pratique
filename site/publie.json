@@ -72,6 +72,21 @@
    "a": 0
   },
   {
+   "id": "mairie-31-decembre-2026",
+   "r": "Services",
+   "t": "Mairie : fermeture anticipée le 31 décembre",
+   "l": [
+    "Services administratifs, techniques et police municipale : fermeture à 16 h.",
+    "Services d'animation : fermeture à 17 h 30."
+   ],
+   "d": "2026-12-27",
+   "f": "2026-12-31",
+   "s": "Site de la mairie",
+   "u": "https://www.ville-st-remy-chevreuse.fr/actualite/infos-ccas-2-2-3/",
+   "b": "o",
+   "a": 0
+  },
+  {
    "id": "mairie-horaires",
    "r": "Services",
    "t": "Mairie",
