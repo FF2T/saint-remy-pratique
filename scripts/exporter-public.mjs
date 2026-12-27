@@ -6,8 +6,9 @@ const T=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris'}).format(new Da
 const garder=(o,k)=>Object.fromEntries(k.filter(c=>o[c]!==undefined&&o[c]!=='').map(c=>[c,o[c]]));
 const PRIVE=/signal\.group|(?:\+33 ?|0)[67](?:[ .]?\d\d){4}|[\w.]+@[\w.]+/;
 const sur=x=>{if(!PRIVE.test(JSON.stringify(x.data)))return true;console.log(`Écartée (mobile, mail ou lien de groupe) : ${x.id}`);return false};
+const RUB=r=>({'Réseaux':'Services','Bonnes adresses':'Commerces'})[r]||r;
 const tri=(a,b)=>a.id<b.id?-1:1;
-const infos=lire(fi).filter(x=>!x.data.pv&&!x.data.off&&(!x.data.f||x.data.f>=T)&&sur(x)).map(x=>({id:x.id,...garder(x.data,['r','t','l','d','f','s','u','b','a'])})).sort(tri);
+const infos=lire(fi).filter(x=>!x.data.pv&&!x.data.off&&(!x.data.f||x.data.f>=T)&&sur(x)).map(x=>({id:x.id,...garder({...x.data,r:RUB(x.data.r)},['r','t','l','d','f','s','u','b','a'])})).sort(tri);
 const sorties=lire(fs).filter(x=>!x.data.off&&(x.data.f||x.data.d)>=T&&sur(x)).map(x=>({id:x.id,...garder(x.data,['d','f','h','t','l','v','k','n','s','u'])})).sort(tri);
 if(!infos.length)throw Error('Export vide : rien n\'est écrit.');
 const t=JSON.stringify({infos,sorties});

@@ -34,6 +34,8 @@ Il est en lecture seule et ne demande aucun compte. `scripts/exporter-public.mjs
 
 Quatre collections : `infos`, `sorties`, `attente` (réservée aux relecteurs) et `config`.
 
+Sept rubriques : Transports, Déchets, Commerces (dont bonnes adresses), Services (dont internet, eau, électricité), Écoles, Sécurité, Perdu, trouvé.
+
 Une info : `r` rubrique, `t` titre, `l` lignes, `d` date de l'info, `f` date de fin, `s` source, `u` lien, `b` badge (`o` officiel, `h` confirmé, `c` à confirmer), `a` urgente, `off` retirée.
 
 Une sortie : `d` début, `f` fin, `h` heure, `t` titre, `l` lieu, `v` commune, `k` étiquettes (`g` gratuit, `e` enfants), `n` détail, `s` source, `u` lien.

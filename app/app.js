@@ -1,13 +1,15 @@
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SR='Saint-Rémy';
-const R=['Transports','Déchets','Écoles','Commerces','Services','Sécurité','Réseaux','Perdu, trouvé','Bonnes adresses'];
+const R=['Transports','Déchets','Commerces','Services','Écoles','Sécurité','Perdu, trouvé'];
+// Anciennes rubriques, réunies avec d'autres le 27 décembre 2026.
+const RUB=r=>({'Réseaux':'Services','Bonnes adresses':'Commerces'})[r]||r;
 // Les infos et les sorties vivent dans la base partagée, jamais dans ce fichier.
 let I=[],E=[],pend=[],retire=[],db=null,relecteur=false,pret=false,edite=false;
 const BD={o:'Officiel',h:'Confirmé',c:'À confirmer'},lv=x=>x.b||(x.c?'c':'h'),lev=x=>!x.f&&(P(T)-P(x.d))/864e5>(lv(x)==='o'?90:45)?'c':lv(x),bd=x=>`<span class="bd ${lev(x)}">${BD[lev(x)]}</span>`;
 // Chaque document lu est nettoyé : la base est partagée, son contenu n'est jamais du code.
 const D8=/^\d{4}-\d\d-\d\d$/,tx=v=>typeof v==='string'?v:'',dt=v=>D8.test(v)?v:'';
-const lireInfo=(id,o)=>({id,r:tx(o.r),t:tx(o.t),l:(Array.isArray(o.l)?o.l:[]).map(tx).filter(Boolean),d:dt(o.d)||T,f:dt(o.f),s:tx(o.s),u:tx(o.u),b:['o','h','c'].includes(o.b)?o.b:'c',a:o.a?1:0,m:o.m?1:0,pv:o.pv?1:0,off:!!o.off});
+const lireInfo=(id,o)=>({id,r:RUB(tx(o.r)),t:tx(o.t),l:(Array.isArray(o.l)?o.l:[]).map(tx).filter(Boolean),d:dt(o.d)||T,f:dt(o.f),s:tx(o.s),u:tx(o.u),b:['o','h','c'].includes(o.b)?o.b:'c',a:o.a?1:0,m:o.m?1:0,pv:o.pv?1:0,off:!!o.off});
 const lireSortie=(id,o)=>({id,d:dt(o.d)||T,f:dt(o.f),h:tx(o.h),t:tx(o.t),l:tx(o.l),v:tx(o.v),k:tx(o.k),n:tx(o.n),s:tx(o.s),u:tx(o.u),off:!!o.off});
 const nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const nu=({id,off,...o})=>o;
