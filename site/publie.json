@@ -101,15 +101,47 @@
    "a": 0
   },
   {
+   "id": "maison-marius",
+   "r": "Commerces",
+   "t": "Maison Marius, bistrot du marché couvert",
+   "l": [
+    "Mercredi 8 h 30 à 11 h 30, vendredi 18 h à 22 h, samedi 7 h à 22 h.",
+    "15 bis rue Ditte."
+   ],
+   "d": "2026-12-27",
+   "s": "Annuaire de la mairie",
+   "u": "https://www.ville-st-remy-chevreuse.fr/fiche-annuaire/maison-marius/",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "nouvel-an-transports-2026",
+   "r": "Transports",
+   "t": "Transports gratuits la nuit du Nouvel An",
+   "l": [
+    "Des lignes et gares, dont celles du RER B, sont ouvertes et gratuites toute la nuit du 31 décembre au 1er janvier.",
+    "La page ne dit rien de Saint-Rémy ni de la coupure en cours. Vérifie les horaires avant de partir."
+   ],
+   "d": "2026-12-15",
+   "f": "2027-01-01",
+   "s": "Blog officiel de la ligne",
+   "u": "https://maligneb.fr/2026-nouvel-an-transport-gratuits-rer-b/",
+   "b": "o",
+   "a": 0
+  },
+  {
    "id": "parkings-chantier",
    "r": "Transports",
-   "t": "Parkings du Prieuré et de l'Yvette",
+   "t": "Parkings du centre pendant le chantier de l'Yvette",
    "l": [
-    "Fermés en semaine en janvier, à cause du chantier. Ouverts le week-end."
+    "Parking de l'Yvette rouvert depuis le 10 décembre. Le chantier est arrêté pendant les fêtes.",
+    "En janvier, un parking fermera pour la phase suivante. La mairie n'a pas encore donné les dates.",
+    "Fin du chantier prévue en avril 2027."
    ],
-   "d": "2026-12-14",
-   "f": "2027-01-31",
-   "s": "Ville de Saint-Rémy",
+   "d": "2026-12-15",
+   "f": "2027-04-30",
+   "s": "Site de la mairie",
+   "u": "https://www.ville-st-remy-chevreuse.fr/actualite/renaturation-de-lyvette-le-chantier-se-poursuit/",
    "b": "o",
    "a": 0
   },
@@ -131,16 +163,16 @@
   {
    "id": "rer-b-coupure",
    "r": "Transports",
-   "t": "RER B coupé entre Antony et Le Guichet",
+   "t": "RER B toujours coupé entre Antony et Le Guichet",
    "l": [
+    "La RATP exclut une reprise en début de semaine, dont le lundi 28 décembre. Aucune nouvelle date.",
     "Des trains circulent entre Saint-Rémy et Le Guichet, environ toutes les 20 minutes.",
     "Bus de remplacement entre Le Guichet et La Croix-de-Berny, via Massy-Palaiseau.",
-    "Orlyval est ouvert aux abonnés Navigo depuis Antony, sans supplément.",
-    "Aucune date de reprise annoncée."
+    "Orlyval est ouvert aux abonnés Navigo depuis Antony, sans supplément."
    ],
-   "d": "2026-12-23",
-   "s": "Blog officiel de la ligne",
-   "u": "https://maligneb.fr/rer-b-perturbations-incendie-massy-palaiseau/",
+   "d": "2026-12-26",
+   "s": "RATP, citée par France 3 Île-de-France",
+   "u": "https://france3-regions.franceinfo.fr/paris-ile-de-france/rer-b-la-reprise-du-trafic-entre-antony-et-le-guichet-reportee-les-usagers-devront-encore-patienter-3471980.html",
    "b": "o",
    "a": 1
   },
@@ -541,6 +573,17 @@
    "u": "https://www.mlcstremy.org/"
   },
   {
+   "id": "michael-hirsch-2027",
+   "d": "2027-04-24",
+   "h": "20 h 30",
+   "t": "Y'a de la joie !, Michaël Hirsch",
+   "l": "Théâtre Raymond-Devos",
+   "v": "Saint-Rémy",
+   "n": "Spectacle.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/ya-de-la-joie-michael-hirsch/"
+  },
+  {
    "id": "musee-lumiere",
    "d": "2027-01-30",
    "h": "15 h",
@@ -550,6 +593,18 @@
    "n": "5 € adhérent, 10 € non adhérent. Inscription obligatoire à l'Office du patrimoine, 01 30 52 22 49.",
    "s": "Mairie de Saint-Rémy",
    "u": "https://www.ville-st-remy-chevreuse.fr/evenement/visite-du-musee-de-la-lumiere-a-orsay/"
+  },
+  {
+   "id": "musiremy-2027",
+   "d": "2027-06-25",
+   "f": "2027-06-27",
+   "h": "20 h 30 les deux premiers soirs, 15 h 30 le dernier jour",
+   "t": "Festival Musirémy",
+   "l": "Espace Jean Racine",
+   "v": "Saint-Rémy",
+   "n": "Concerts.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/festival-musiremy-2027/"
   },
   {
    "id": "noel-breteuil",
@@ -609,13 +664,14 @@
   {
    "id": "soiree-pyjama",
    "d": "2027-01-23",
-   "h": "Dès 16 h",
+   "h": "16 h à 22 h",
    "t": "Soirée pyjama",
    "l": "Orite des mots, librairie-café",
    "v": "Saint-Rémy",
-   "k": "e",
-   "n": "Pour les petits, puis les plus grands le soir. Horaires à confirmer.",
-   "s": "Affiche de la librairie"
+   "k": "ge",
+   "n": "16 h : 0 à 3 ans. 17 h : 3 à 6 ans. 18 h : 6 à 9 ans. 19 h : 9 à 13 ans. 20 h : ados. 21 h : adultes. Réservation conseillée, 15 places par créneau.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/samedi-23-janvier/"
   },
   {
    "id": "solo-de-piano",
@@ -631,12 +687,14 @@
   {
    "id": "sophie-forte",
    "d": "2027-01-22",
-   "h": "17 h 30",
+   "h": "17 h",
    "t": "Rencontre et dédicace de Sophie Forte",
    "l": "Orite des mots, librairie-café",
    "v": "Saint-Rémy",
-   "n": "Nuits de la lecture.",
-   "s": "Affiche de la librairie"
+   "k": "g",
+   "n": "Nuits de la lecture. La mairie annonce 17 h, l'affiche de la librairie 17 h 30.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/vendredi-22-janvier/"
   },
   {
    "id": "sortant-de-lecole",
@@ -651,6 +709,26 @@
    "u": "https://oazis.app/evenements/en-sortant-de-l-ecole-saint-remy-les-chevreuse"
   },
   {
+   "id": "te-deum-notre-dame-2027",
+   "d": "2027-02-28",
+   "t": "Un te deum pour Notre-Dame",
+   "l": "Maison des associations Claude Génot",
+   "v": "Chevreuse",
+   "n": "Documentaire. Heure à confirmer.",
+   "s": "Mairie de Chevreuse",
+   "u": "https://www.chevreuse.fr/agenda/970-documentaire-fujisan-no-kaze-2"
+  },
+  {
+   "id": "tel-un-phenix-amaia",
+   "d": "2027-03-19",
+   "h": "20 h 30",
+   "t": "Tel un phénix, Amaia",
+   "l": "Théâtre Raymond-Devos",
+   "v": "Saint-Rémy",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/tel-un-phenix-amaia/"
+  },
+  {
    "id": "turlututu",
    "d": "2027-01-31",
    "h": "10 h 30, 15 h 30, 17 h",
@@ -663,6 +741,18 @@
    "u": "https://www.ville-st-remy-chevreuse.fr/evenement/turlututu-la-tortue/"
   },
   {
+   "id": "visa-des-visages-2027",
+   "d": "2027-02-23",
+   "f": "2027-03-13",
+   "h": "10 h à 18 h",
+   "t": "Visa des visages",
+   "l": "Espace Roxane",
+   "v": "Chevreuse",
+   "n": "Exposition.",
+   "s": "Mairie de Chevreuse",
+   "u": "https://www.chevreuse.fr/agenda/968-exposition-visa-des-visages"
+  },
+  {
    "id": "voeux-du-maire",
    "d": "2027-01-13",
    "h": "19 h",
@@ -671,6 +761,16 @@
    "v": "Saint-Rémy",
    "s": "Mairie de Saint-Rémy",
    "u": "https://www.ville-st-remy-chevreuse.fr/evenement/ceremonie-des-voeux-du-maire-2027-2/"
+  },
+  {
+   "id": "voyage-centre-terre",
+   "d": "2027-04-17",
+   "h": "20 h 30",
+   "t": "Voyage au centre de la Terre",
+   "l": "Théâtre Raymond-Devos",
+   "v": "Saint-Rémy",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/evenement/voyage-au-centre-de-la-terre/"
   }
  ]
 }
