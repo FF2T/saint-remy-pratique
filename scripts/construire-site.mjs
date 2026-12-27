@@ -11,7 +11,6 @@ writeFileSync(D+'/index.html',change(readFileSync('app/index.html','utf8'),[
  ['</head>','<style>#il .inf>.row:last-child{display:none}</style></head>'],
  ["Ce qui se dit en ville, rangé par sujet.",`Les infos de la ville, rangées par sujet. Site d'habitants, sans lien avec la mairie. Mis à jour le ${maj}.`],
  ['Démo personnelle, sans lien avec la mairie.','Site personnel, sans lien avec la mairie.'],
- ['les sites publics, les affiches et le groupe des habitants, sans aucun nom.','les sites publics et les affiches.'],
  [/<p id="fr"[^>]*>.*?<\/p>/,`<p id="fr" style="margin-top:12px">Dernière mise à jour : ${maj}.</p>`],
  [/<script type="module">[\s\S]*?<\/script>/,''],
  ['<script src="app.js"></script>','<script src="lecture.js"></script><script src="app.js"></script>']]));

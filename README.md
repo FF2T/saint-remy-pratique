@@ -28,7 +28,7 @@ Ouvre ensuite http://localhost:4173. Les données sont fictives et reviennent à
 
 https://ff2t.github.io/saint-remy-pratique/
 
-Il est en lecture seule et ne demande aucun compte. `scripts/exporter-public.mjs` prépare `site/publie.json` à partir de la base : seules les infos au badge « Officiel » et les sorties en font partie. Ce qui vient des habitants reste dans Claude. Chaque envoi sur `main` le remet en ligne si les contrôles passent.
+Il est en lecture seule et ne demande aucun compte. `scripts/exporter-public.mjs` prépare `site/publie.json` à partir de la base : les infos « Officiel » et « Confirmé » et les sorties en font partie, sauf celles marquées « Garder dans Claude » (`pv`). Les « À confirmer » restent dans Claude. Chaque envoi sur `main` le remet en ligne si les contrôles passent.
 
 ## Données
 

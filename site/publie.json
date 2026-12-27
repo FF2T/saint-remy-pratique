@@ -15,6 +15,19 @@
    "a": 0
   },
   {
+   "id": "bois-chauffage",
+   "r": "Bonnes adresses",
+   "t": "Bois de chauffage",
+   "l": [
+    "Fournisseurs cités par des habitants : Gruchy, Molinario, Sefema.",
+    "Des voisins du Rhodon envisagent une commande groupée l'été prochain."
+   ],
+   "d": "2026-12-13",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "h",
+   "a": 0
+  },
+  {
    "id": "bornes-textiles",
    "r": "Déchets",
    "t": "Bornes à textiles : collecte suspendue",
@@ -26,6 +39,48 @@
    "s": "Siom",
    "u": "https://www.siom.fr/2026/06/10/interruption-de-la-collecte-des-bornes-textiles-2/",
    "b": "o",
+   "a": 0
+  },
+  {
+   "id": "cambriolages-dec-2026",
+   "r": "Sécurité",
+   "t": "Cambriolages signalés dans plusieurs quartiers",
+   "l": [
+    "Rhodon, Beauséjour et Beauplan, souvent en début de soirée.",
+    "Un fait suspect ou un cambriolage : appelez le 17."
+   ],
+   "d": "2026-12-25",
+   "f": "2027-01-15",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "h",
+   "a": 1
+  },
+  {
+   "id": "chat-blanc",
+   "r": "Perdu, trouvé",
+   "t": "Chat blanc à taches grises",
+   "l": [
+    "Mâle d'environ un an, disparu depuis le 7 décembre à Saint-Rémy."
+   ],
+   "d": "2026-12-19",
+   "f": "2027-01-31",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "h",
+   "a": 0
+  },
+  {
+   "id": "chat-cernay-dec-2026",
+   "r": "Perdu, trouvé",
+   "t": "Chat perdu à Cernay-la-Ville",
+   "l": [
+    "Mâle de 2 ans et demi, disparu depuis le 23 décembre. Tête et queue gris foncé, corps clair, sans collier, pucé.",
+    "Pensez à vérifier garages, caves et cabanes de jardin.",
+    "Le contact des propriétaires est sur l'affiche, dans le groupe Signal."
+   ],
+   "d": "2026-12-26",
+   "f": "2027-01-31",
+   "s": "Affiche, vue dans le groupe Signal Infos Saint Rémy",
+   "b": "h",
    "a": 0
   },
   {
@@ -112,6 +167,22 @@
    "s": "Annuaire de la mairie",
    "u": "https://www.ville-st-remy-chevreuse.fr/fiche-annuaire/maison-marius/",
    "b": "o",
+   "a": 0
+  },
+  {
+   "id": "my5vocah8nuhr",
+   "r": "Commerces",
+   "t": "Boulangerie : horaires d'ouverture pour les fêtes de Noël",
+   "l": [
+    "Lundi 21 et mardi 22 décembre : 7 h à 13 h et 15 h à 19 h 30.",
+    "Mercredi 23 décembre : 7 h à 13 h et 15 h à 19 h.",
+    "Jeudi 24 décembre : 7 h 30 à 13 h 30 et 14 h 30 à 19 h. Vendredi 25 décembre : 8 h à 12 h 30.",
+    "Fermé le samedi 26 et le dimanche 27 décembre."
+   ],
+   "d": "2026-12-27",
+   "f": "2026-12-27",
+   "s": "Affichage en vitrine (Le Délice De Beaulieu)",
+   "b": "h",
    "a": 0
   },
   {
