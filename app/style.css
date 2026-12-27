@@ -48,7 +48,7 @@ form input:not([type=checkbox]),form textarea,form select,#sem,#txt{width:100%;m
 form .f{grid-column:1/-1}form .c{display:flex;gap:18px;flex-wrap:wrap}form .c label{display:flex;align-items:center;gap:8px;min-height:44px}input[type=checkbox]{width:22px;height:22px;accent-color:var(--main)}
 .up{background:var(--card);border-radius:14px;padding:18px;margin-top:14px;display:grid;gap:10px}.up input{max-width:100%}
 .p{border-top:1.5px solid var(--line);padding:14px 0;display:grid;gap:8px}
-label.pv{display:flex;align-items:center;gap:8px;min-height:44px}#cs:empty{display:none}#cs{background:var(--card);border-radius:12px;padding:12px 16px;margin-bottom:18px;font-weight:600}
+.av{color:var(--hot);font-weight:600;font-size:15px}label.pv{display:flex;align-items:center;gap:8px;min-height:44px}#cs:empty{display:none}#cs{background:var(--card);border-radius:12px;padding:12px 16px;margin-bottom:18px;font-weight:600}
 #txt{min-height:400px;line-height:1.5;resize:vertical}
 
 footer{background:var(--card);padding:22px 0 34px}dialog{border:0;border-radius:18px;padding:22px;width:min(560px,calc(100vw - 24px));background:var(--bg);color:var(--ink);max-height:86vh;overflow:auto}dialog::backdrop{background:#0008}
