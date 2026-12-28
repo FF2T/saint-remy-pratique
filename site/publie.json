@@ -240,15 +240,17 @@
   {
    "id": "nouvel-an-transports-2026",
    "r": "Transports",
-   "t": "Transports gratuits la nuit du Nouvel An",
+   "t": "Transports gratuits du 31 décembre 17 h au 1er janvier midi",
    "l": [
-    "Des lignes et gares, dont celles du RER B, sont ouvertes et gratuites toute la nuit du 31 décembre au 1er janvier.",
-    "La page ne dit rien de Saint-Rémy ni de la coupure en cours. Vérifie les horaires avant de partir."
+    "Gratuité en Île-de-France du jeudi 31 décembre à 17 h au vendredi 1er janvier à midi, hors zones aéroportuaires.",
+    "Des lignes et gares, dont celles du RER B, sont annoncées ouvertes toute la nuit.",
+    "Attention : le RER B reste coupé entre Antony et Le Guichet, sans date de reprise.",
+    "Horaires de nuit à Saint-Rémy à confirmer. Vérifie avant de partir."
    ],
-   "d": "2026-12-15",
+   "d": "2026-12-22",
    "f": "2027-01-01",
-   "s": "Blog officiel de la ligne",
-   "u": "https://maligneb.fr/2026-nouvel-an-transport-gratuits-rer-b/",
+   "s": "Transilien, blog de la ligne J",
+   "u": "https://malignej.transilien.com/2026/12/22/nuit-de-la-saint-sylvestre-il-est-lheure-de-ne-pas-rentrer-jusquau-bout-de-la-nuit-sur-la-ligne-j/",
    "b": "o",
    "a": 0
   },
@@ -288,14 +290,14 @@
    "r": "Transports",
    "t": "RER B toujours coupé entre Antony et Le Guichet",
    "l": [
-    "La RATP exclut une reprise en début de semaine, dont le lundi 28 décembre. Aucune nouvelle date.",
+    "Toujours aucune date de reprise ce lundi 28 décembre. La RATP a promis un nouveau point en début de semaine.",
+    "Compte près de 1 h 30 en bus entre Le Guichet et Antony, selon un habitant. Changement à Massy-Palaiseau.",
     "Des trains circulent entre Saint-Rémy et Le Guichet, environ toutes les 20 minutes.",
-    "Bus de remplacement entre Le Guichet et La Croix-de-Berny, via Massy-Palaiseau.",
     "Orlyval est ouvert aux abonnés Navigo depuis Antony, sans supplément."
    ],
-   "d": "2026-12-26",
-   "s": "RATP, citée par France 3 Île-de-France",
-   "u": "https://france3-regions.franceinfo.fr/paris-ile-de-france/rer-b-la-reprise-du-trafic-entre-antony-et-le-guichet-reportee-les-usagers-devront-encore-patienter-3471980.html",
+   "d": "2026-12-28",
+   "s": "RATP, citée par ICI, et groupe Signal Infos Saint Rémy",
+   "u": "https://www.ici.fr/ile-de-france/essonne-91/massy/incendie-a-massy-pas-de-reprise-en-debut-de-semaine-prochaine-sur-le-rer-b-4014169",
    "b": "o",
    "a": 1
   },
@@ -309,20 +311,6 @@
    "d": "2026-12-02",
    "f": "2027-08-15",
    "s": "Presse, relayée dans le groupe Signal Infos Saint Rémy",
-   "b": "c",
-   "a": 0
-  },
-  {
-   "id": "rer-b-reprise",
-   "r": "Transports",
-   "t": "RER B : reprise début janvier au plus tôt ?",
-   "l": [
-    "C'est ce qu'un agent en gare aurait dit à un habitant le 23 décembre.",
-    "La RATP, elle, n'a donné aucune date."
-   ],
-   "d": "2026-12-23",
-   "f": "2027-01-10",
-   "s": "Groupe Signal Infos Saint Rémy",
    "b": "c",
    "a": 0
   },
@@ -639,6 +627,16 @@
    "n": "Inscription obligatoire au 01 30 47 48 40.",
    "s": "Mairie de Saint-Rémy",
    "u": "https://www.ville-st-remy-chevreuse.fr/evenement/galette-des-rois-des-seniors-27/"
+  },
+  {
+   "id": "generation-80-2027",
+   "d": "2027-01-09",
+   "t": "Génération 80",
+   "l": "La Chouette, route de Limours",
+   "v": "Cernay",
+   "n": "Tubes des années 80, avec ou sans repas. Dès 6 ans, à partir de 53,50 €. Séances annoncées à 19 h 30 et 21 h 15, heure à confirmer à la réservation.",
+   "s": "Oazis",
+   "u": "https://oazis.app/evenements/generation-80-cernay-la-ville-2027-01-09"
   },
   {
    "id": "grande-vadrouille",
