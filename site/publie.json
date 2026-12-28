@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "infos": [
   {
    "id": "attestations-garde",
@@ -235,22 +235,6 @@
    "s": "Annuaire de la mairie",
    "u": "https://www.ville-st-remy-chevreuse.fr/fiche-annuaire/maison-marius/",
    "b": "o",
-   "a": 0
-  },
-  {
-   "id": "my5vocah8nuhr",
-   "r": "Commerces",
-   "t": "Boulangerie : horaires d'ouverture pour les fêtes de Noël",
-   "l": [
-    "Lundi 21 et mardi 22 décembre : 7 h à 13 h et 15 h à 19 h 30.",
-    "Mercredi 23 décembre : 7 h à 13 h et 15 h à 19 h.",
-    "Jeudi 24 décembre : 7 h 30 à 13 h 30 et 14 h 30 à 19 h. Vendredi 25 décembre : 8 h à 12 h 30.",
-    "Fermé le samedi 26 et le dimanche 27 décembre."
-   ],
-   "d": "2026-12-27",
-   "f": "2026-12-27",
-   "s": "Affichage en vitrine (Le Délice De Beaulieu)",
-   "b": "h",
    "a": 0
   },
   {
@@ -804,17 +788,6 @@
    "n": "Spectacle.",
    "s": "Mairie de Chevreuse",
    "u": "https://www.chevreuse.fr/agenda/967-spectacle-les-quatre-maisons"
-  },
-  {
-   "id": "revue-renaissance",
-   "d": "2026-09-25",
-   "f": "2026-12-27",
-   "t": "La Revue, Renaissance",
-   "l": "La Chouette",
-   "v": "Cernay",
-   "n": "Dernier jour le 27 décembre. Horaires sur le site.",
-   "s": "Destination Yvelines",
-   "u": "https://www.destination-yvelines.fr/evenement/spectacle-la-revue-renaissance/"
   },
   {
    "id": "sapin-des-clowns",
