@@ -168,6 +168,22 @@
    "a": 0
   },
   {
+   "id": "cours-espagnol-arc",
+   "r": "Services",
+   "t": "Cours d'espagnol pour adultes à l'ARC",
+   "l": [
+    "L'association ARC de Saint-Rémy propose 26 séances de 1 h 30, avec les bases pour se débrouiller en voyage.",
+    "246 € l'année, plus 25 € d'adhésion adulte obligatoire.",
+    "Demandez à l'association s'il reste des places en cours d'année."
+   ],
+   "d": "2026-12-29",
+   "f": "2027-08-31",
+   "s": "ARC de Saint-Rémy, page HelloAsso",
+   "u": "https://www.helloasso.com/associations/accueil-rencontre-culture-saint-remy-les-chevreuse/adhesions/adhesion-2026",
+   "b": "o",
+   "a": 0
+  },
+  {
    "id": "forum-metiers",
    "r": "Écoles",
    "t": "Forum des métiers au collège Coubertin",
@@ -215,11 +231,12 @@
    "t": "Mairie",
    "l": [
     "Lundi à vendredi : 8 h 30 à 12 h et 13 h 15 à 17 h. Fermée le mardi après-midi.",
+    "Samedi : 9 h à 12 h 30, pour la biométrie (titres d'identité).",
     "Téléphone : 01 30 47 05 00."
    ],
-   "d": "2026-12-26",
+   "d": "2026-12-29",
    "s": "Site de la mairie",
-   "u": "https://www.ville-st-remy-chevreuse.fr/nous-contacter/",
+   "u": "https://www.ville-st-remy-chevreuse.fr/sortir/",
    "b": "o",
    "a": 0
   },
@@ -288,16 +305,16 @@
   {
    "id": "rer-b-coupure",
    "r": "Transports",
-   "t": "RER B : pas de reprise cette semaine entre Antony et Le Guichet",
+   "t": "RER B : toujours pas de date de reprise entre Antony et Le Guichet",
    "l": [
-    "Annonce de la RATP lundi 28 décembre. Aucune date de réouverture.",
-    "Autre trajet vers Paris : bus puis train par Versailles. Une habitante a mis une heure jusqu'à Montparnasse lundi matin.",
-    "En bus de remplacement, compte près de 1 h 30 entre Le Guichet et Antony, selon un habitant. Changement à Massy-Palaiseau.",
-    "Entre Saint-Rémy et Le Guichet, un train toutes les 20 à 30 minutes environ."
+    "Pas de reprise cette semaine. La RATP ne donne aucune date. Le trafic reprendra d'abord avec moins de trains.",
+    "Bus de remplacement entre La Croix de Berny et Le Guichet, avec changement à Massy-Palaiseau. Compte près de 1 h 30 entre Le Guichet et Antony, selon un habitant.",
+    "Avec un Navigo annuel ou mensuel, l'Orlyval est gratuit depuis Antony pour rejoindre la ligne 14.",
+    "Autre trajet vers Paris : bus puis train par Versailles. Une habitante a mis une heure jusqu'à Montparnasse lundi matin."
    ],
-   "d": "2026-12-28",
-   "s": "RATP, citée par 20 Minutes, et groupe Signal Infos Saint Rémy",
-   "u": "https://20minutes.fr/societe/4272486-20261228-rer-b-circulation-reste-interrompue-duree-indeterminee-sud-paris",
+   "d": "2026-12-29",
+   "s": "RATP et Département de l'Essonne, cités par Le Journal Toulousain, et groupe Signal Infos Saint Rémy",
+   "u": "https://www.lejournaltoulousain.fr/ile-de-france/essonne/rer-b-toujours-pas-date-reouverture-a-quoi-doivent-sattendre-usagers-408204/",
    "b": "o",
    "a": 1
   },
@@ -405,6 +422,31 @@
    "n": "Comédie policière avec Jules Verne et Conan Doyle. Sur billetterie.",
    "s": "Mairie de Saint-Rémy",
    "u": "https://www.ville-st-remy-chevreuse.fr/evenement/les-aventuriers-de-minuit/"
+  },
+  {
+   "id": "bookface-concours-2027",
+   "d": "2026-12-18",
+   "f": "2027-01-24",
+   "t": "Concours photo Bookface",
+   "l": "En ligne, sur le site de la mairie",
+   "v": "Saint-Rémy",
+   "k": "e",
+   "n": "Nuits de la lecture. Prolonge la couverture d'un livre avec ton visage ou ton corps. Une photo par personne, à envoyer avant le 24 janvier à 23 h 55.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/bookface-challenge/"
+  },
+  {
+   "id": "bookface-expo-2027",
+   "d": "2027-01-27",
+   "f": "2027-01-31",
+   "h": "Mercredi 14 h à 17 h, samedi et dimanche 10 h à 12 h et 14 h à 17 h",
+   "t": "Exposition des photos Bookface",
+   "l": "Salle Marie-Curie, 15 rue Ditte",
+   "v": "Saint-Rémy",
+   "k": "ge",
+   "n": "Jeudi et vendredi réservés aux scolaires.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/bookface-challenge/"
   },
   {
    "id": "cabaret-chevreuse",
