@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "infos": [
   {
    "id": "attestations-garde",
@@ -288,16 +288,16 @@
   {
    "id": "rer-b-coupure",
    "r": "Transports",
-   "t": "RER B toujours coupé entre Antony et Le Guichet",
+   "t": "RER B : pas de reprise cette semaine entre Antony et Le Guichet",
    "l": [
-    "Toujours aucune date de reprise ce lundi 28 décembre. La RATP a promis un nouveau point en début de semaine.",
-    "Compte près de 1 h 30 en bus entre Le Guichet et Antony, selon un habitant. Changement à Massy-Palaiseau.",
-    "Des trains circulent entre Saint-Rémy et Le Guichet, environ toutes les 20 minutes.",
-    "Orlyval est ouvert aux abonnés Navigo depuis Antony, sans supplément."
+    "Annonce de la RATP lundi 28 décembre. Aucune date de réouverture.",
+    "Autre trajet vers Paris : bus puis train par Versailles. Une habitante a mis une heure jusqu'à Montparnasse lundi matin.",
+    "En bus de remplacement, compte près de 1 h 30 entre Le Guichet et Antony, selon un habitant. Changement à Massy-Palaiseau.",
+    "Entre Saint-Rémy et Le Guichet, un train toutes les 20 à 30 minutes environ."
    ],
    "d": "2026-12-28",
-   "s": "RATP, citée par ICI, et groupe Signal Infos Saint Rémy",
-   "u": "https://www.ici.fr/ile-de-france/essonne-91/massy/incendie-a-massy-pas-de-reprise-en-debut-de-semaine-prochaine-sur-le-rer-b-4014169",
+   "s": "RATP, citée par 20 Minutes, et groupe Signal Infos Saint Rémy",
+   "u": "https://20minutes.fr/societe/4272486-20261228-rer-b-circulation-reste-interrompue-duree-indeterminee-sud-paris",
    "b": "o",
    "a": 1
   },
