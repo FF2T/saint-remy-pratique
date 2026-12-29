@@ -332,6 +332,22 @@
    "a": 0
   },
   {
+   "id": "rue-ditte-sens-unique",
+   "r": "Transports",
+   "t": "Rue Ditte à sens unique",
+   "l": [
+    "Les travaux sont terminés. La rue Ditte est maintenant à sens unique pour les voitures.",
+    "Elle a une piste cyclable protégée et des trottoirs accessibles à tous.",
+    "Les travaux de la rue de l'Étang sont terminés aussi."
+   ],
+   "d": "2026-12-29",
+   "f": "2027-03-31",
+   "s": "Site de la mairie",
+   "u": "https://www.ville-st-remy-chevreuse.fr/actualite/deux-rues-renovees-pour-ameliorer-le-cadre-de-vie-et-les-deplacements/",
+   "b": "o",
+   "a": 0
+  },
+  {
    "id": "sapins-2027",
    "r": "Déchets",
    "t": "Que faire de son sapin",
@@ -342,6 +358,22 @@
    "f": "2027-01-31",
    "s": "Siom",
    "u": "https://www.siom.fr/2026/12/21/collecte-des-sapins-2027/",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "urgence-dentaire",
+   "r": "Services",
+   "t": "Urgence dentaire : qui appeler",
+   "l": [
+    "Dimanches et jours fériés, 10 h à 14 h : dentiste de garde des Yvelines au 01 39 51 21 21.",
+    "Dimanches et jours fériés, 8 h à 16 h : questionnaire sur urgences-dentaires.org, puis un professionnel rappelle.",
+    "La nuit, aucun hôpital des Yvelines n'assure les soins dentaires, selon InfosYvelines. Il faut aller à la Pitié-Salpêtrière, à Paris 13e.",
+    "Visage ou cou qui gonfle, difficulté à respirer ou à avaler, saignement important : appelez le 15."
+   ],
+   "d": "2026-12-29",
+   "s": "Mairie de Toussus-le-Noble et InfosYvelines",
+   "u": "https://www.mairie-toussus.fr/sante/303088",
    "b": "o",
    "a": 0
   }
