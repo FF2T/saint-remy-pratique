@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "infos": [
   {
    "id": "attestations-garde",
@@ -257,18 +257,17 @@
   {
    "id": "nouvel-an-transports-2026",
    "r": "Transports",
-   "t": "Transports gratuits du 31 décembre 17 h au 1er janvier midi",
+   "t": "Nuit du 31 décembre : bus N122 entre Châtelet et Saint-Rémy",
    "l": [
-    "Gratuité en Île-de-France du jeudi 31 décembre à 17 h au vendredi 1er janvier à midi, hors zones aéroportuaires.",
-    "Des lignes et gares, dont celles du RER B, sont annoncées ouvertes toute la nuit.",
-    "Attention : le RER B reste coupé entre Antony et Le Guichet, sans date de reprise.",
-    "Horaires de nuit à Saint-Rémy à confirmer. Vérifie avant de partir."
+    "Le RER B venant de Paris s'arrêtera à Antony. Le Noctilien N122 est annoncé en remplacement, de Châtelet à Saint-Rémy.",
+    "Transports gratuits en Île-de-France du jeudi 31 décembre à 17 h au vendredi 1er janvier à midi, hors dessertes des aéroports.",
+    "Horaires du N122 et trains de nuit entre Le Guichet et Saint-Rémy à confirmer. Vérifie avant de partir."
    ],
-   "d": "2026-12-22",
+   "d": "2026-12-29",
    "f": "2027-01-01",
-   "s": "Transilien, blog de la ligne J",
-   "u": "https://malignej.transilien.com/2026/12/22/nuit-de-la-saint-sylvestre-il-est-lheure-de-ne-pas-rentrer-jusquau-bout-de-la-nuit-sur-la-ligne-j/",
-   "b": "o",
+   "s": "Le Journal Toulousain",
+   "u": "https://www.lejournaltoulousain.fr/ile-de-france/nouvel-an-ile-de-france-voici-metros-rer-trains-circuleront-toute-nuit-408278/",
+   "b": "c",
    "a": 0
   },
   {
@@ -307,14 +306,14 @@
    "r": "Transports",
    "t": "RER B : toujours pas de date de reprise entre Antony et Le Guichet",
    "l": [
-    "Pas de reprise cette semaine. La RATP ne donne aucune date. Le trafic reprendra d'abord avec moins de trains.",
-    "Bus de remplacement entre La Croix de Berny et Le Guichet, avec changement à Massy-Palaiseau. Compte près de 1 h 30 entre Le Guichet et Antony, selon un habitant.",
-    "Avec un Navigo annuel ou mensuel, l'Orlyval est gratuit depuis Antony pour rejoindre la ligne 14.",
-    "Autre trajet vers Paris : bus puis train par Versailles. Une habitante a mis une heure jusqu'à Montparnasse lundi matin."
+    "Pas de reprise cette semaine et aucune date annoncée. Le trafic reprendra d'abord avec moins de trains, plus lents.",
+    "Entre Saint-Rémy et Le Guichet, des trains circulent en navette, environ toutes les 20 minutes selon l'info du 21 décembre.",
+    "Bus entre Le Guichet et La Croix de Berny, avec changement à Massy-Palaiseau. Le Guichet - Massy : toutes les 12 min en pointe, 15 min en heure creuse. Massy - La Croix de Berny : 6 et 10 min. Compte près de 1 h 30 entre Le Guichet et Antony, selon un habitant.",
+    "Avec un Navigo annuel ou mensuel, l'Orlyval est gratuit depuis Antony pour rejoindre la ligne 14. Autre trajet vers Paris : bus puis train par Versailles."
    ],
    "d": "2026-12-29",
-   "s": "RATP et Département de l'Essonne, cités par Le Journal Toulousain, et groupe Signal Infos Saint Rémy",
-   "u": "https://www.lejournaltoulousain.fr/ile-de-france/essonne/rer-b-toujours-pas-date-reouverture-a-quoi-doivent-sattendre-usagers-408204/",
+   "s": "maligneb.fr, blog du RER B, et groupe Signal Infos Saint Rémy",
+   "u": "https://maligneb.fr/rer-b-incendie-de-massy-palaiseau/",
    "b": "o",
    "a": 1
   },
@@ -360,6 +359,23 @@
    "u": "https://www.siom.fr/2026/12/21/collecte-des-sapins-2027/",
    "b": "o",
    "a": 0
+  },
+  {
+   "id": "secheresse-catnat-2026",
+   "r": "Services",
+   "t": "Fissures dues à la sécheresse : à déclarer avant le 23 janvier",
+   "l": [
+    "Saint-Rémy est reconnue en catastrophe naturelle pour la sécheresse de 2026 (arrêté du 18 décembre, publié le 24 décembre).",
+    "Déclarez vos dégâts à votre assureur au plus tard le samedi 23 janvier 2027.",
+    "Joignez des photos datées et citez l'arrêté : NOR INTE2634079A.",
+    "La reconnaissance ne garantit pas l'indemnisation. Une franchise de 1 520 € s'applique."
+   ],
+   "d": "2026-12-30",
+   "f": "2027-01-23",
+   "s": "La Clé Publique et InfosYvelines, d'après le Journal officiel",
+   "u": "https://laclepublique.fr/yvelines/articles/2026/2026-12-29-secheresse-catastrophe-naturelle/",
+   "b": "o",
+   "a": 1
   },
   {
    "id": "urgence-dentaire",
@@ -549,6 +565,16 @@
    "n": "Transport gratuit sur demande au CCAS.",
    "s": "Mairie de Saint-Rémy",
    "u": "https://www.ville-st-remy-chevreuse.fr/evenement/cine-linterg-tous-en-scene-2/"
+  },
+  {
+   "id": "concours-nouvelles-lirenval-2027",
+   "d": "2026-10-01",
+   "f": "2027-02-06",
+   "t": "Concours de nouvelles Lirenval",
+   "v": "Chevreuse",
+   "n": "Concours d'écriture ouvert jusqu'au 6 février. Conditions de participation à confirmer sur la page.",
+   "s": "Mairie de Chevreuse",
+   "u": "https://www.chevreuse.fr/agenda/946-lirenval-concours-de-nouvelles-2"
   },
   {
    "id": "conference-inegalites",
@@ -801,12 +827,13 @@
   {
    "id": "mariage-et-chatiment",
    "d": "2027-01-17",
+   "h": "17 h",
    "t": "Mariage et châtiment",
-   "l": "MLC de Saint-Rémy",
-   "v": "Saint-Rémy",
-   "n": "Spectacle. Heure, salle et réservation à voir avec la MLC.",
+   "l": "Centre culturel Marcel Pagnol, 8 rue Descartes",
+   "v": "Bures-sur-Yvette",
+   "n": "Comédie proposée par la MLC de Saint-Rémy. 15 €, 8 € de 10 à 18 ans, 3 € avant 10 ans. Réservation en ligne.",
    "s": "MLC",
-   "u": "https://www.mlcstremy.org/"
+   "u": "https://www.mlcstremy.org/spectacle/mariage-et-chatiment-bures-sur-yvette-91440/"
   },
   {
    "id": "michael-hirsch-2027",
