@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "infos": [
   {
    "id": "attestations-garde",
@@ -123,6 +123,22 @@
    "f": "2027-01-31",
    "s": "Affiche, vue dans le groupe Signal Infos Saint Rémy",
    "b": "h",
+   "a": 0
+  },
+  {
+   "id": "chat-tigre-rhodon-dec-2026",
+   "r": "Perdu, trouvé",
+   "t": "Chat tigré trouvé au Rhodon : il est décédé",
+   "l": [
+    "Un chat tigré brun, blessé à une patte, a été trouvé dans le quartier du Rhodon fin décembre.",
+    "Il est mort, selon un message relayé dans le groupe le 30 décembre.",
+    "La fourrière devait le récupérer et le rendre à ses propriétaires s'il est identifié.",
+    "Un chat ressemblant serait recherché à Châteaufort. Le lien n'est pas confirmé."
+   ],
+   "d": "2026-12-30",
+   "f": "2027-01-15",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "c",
    "a": 0
   },
   {
@@ -259,15 +275,16 @@
    "r": "Transports",
    "t": "Nuit du 31 décembre : bus N122 entre Châtelet et Saint-Rémy",
    "l": [
-    "Le RER B venant de Paris s'arrêtera à Antony. Le Noctilien N122 est annoncé en remplacement, de Châtelet à Saint-Rémy.",
-    "Transports gratuits en Île-de-France du jeudi 31 décembre à 17 h au vendredi 1er janvier à midi, hors dessertes des aéroports.",
-    "Horaires du N122 et trains de nuit entre Le Guichet et Saint-Rémy à confirmer. Vérifie avant de partir."
+    "Le RER B venant de Paris s'arrête à Antony. Le Noctilien N122 le remplace, de Châtelet à Saint-Rémy. Les bus de nuit roulent comme une nuit de week-end.",
+    "Attention au bus de remplacement : dernier départ de Massy-Palaiseau vers Le Guichet vers 0 h 10, selon les horaires habituels cités par InfosYvelines et Sortiraparis. Aucune prolongation trouvée.",
+    "Transports gratuits du jeudi 31 décembre à 17 h au vendredi 1er janvier à midi, hors dessertes des aéroports.",
+    "Horaires du N122 et trains de nuit entre Le Guichet et Saint-Rémy à confirmer. Vérifie sur l'appli Île-de-France Mobilités avant de partir."
    ],
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "f": "2027-01-01",
-   "s": "Le Journal Toulousain",
-   "u": "https://www.lejournaltoulousain.fr/ile-de-france/nouvel-an-ile-de-france-voici-metros-rer-trains-circuleront-toute-nuit-408278/",
-   "b": "c",
+   "s": "Île-de-France Mobilités, InfosYvelines et Sortiraparis",
+   "u": "https://www.iledefrance-mobilites.fr/en/actualites/nuit-du-31-decembre-on-vous-depose",
+   "b": "o",
    "a": 0
   },
   {
@@ -361,23 +378,6 @@
    "a": 0
   },
   {
-   "id": "secheresse-catnat-2026",
-   "r": "Services",
-   "t": "Fissures dues à la sécheresse : à déclarer avant le 23 janvier",
-   "l": [
-    "Saint-Rémy est reconnue en catastrophe naturelle pour la sécheresse de 2026 (arrêté du 18 décembre, publié le 24 décembre).",
-    "Déclarez vos dégâts à votre assureur au plus tard le samedi 23 janvier 2027.",
-    "Joignez des photos datées et citez l'arrêté : NOR INTE2634079A.",
-    "La reconnaissance ne garantit pas l'indemnisation. Une franchise de 1 520 € s'applique."
-   ],
-   "d": "2026-12-30",
-   "f": "2027-01-23",
-   "s": "La Clé Publique et InfosYvelines, d'après le Journal officiel",
-   "u": "https://laclepublique.fr/yvelines/articles/2026/2026-12-29-secheresse-catastrophe-naturelle/",
-   "b": "o",
-   "a": 1
-  },
-  {
    "id": "urgence-dentaire",
    "r": "Services",
    "t": "Urgence dentaire : qui appeler",
@@ -462,17 +462,6 @@
    "n": "Nuits de la lecture. Dès 6 ans, 10 € par personne, 8 places.",
    "s": "Mairie de Saint-Rémy",
    "u": "https://www.ville-st-remy-chevreuse.fr/mercredi-20-janvier/"
-  },
-  {
-   "id": "aventures-de-noel",
-   "d": "2026-11-25",
-   "f": "2026-12-30",
-   "t": "Les Aventures de Noël",
-   "l": "La Chouette",
-   "v": "Cernay",
-   "n": "Jours et horaires sur le site.",
-   "s": "Destination Yvelines",
-   "u": "https://www.destination-yvelines.fr/evenement/les-aventures-de-noel/"
   },
   {
    "id": "aventuriers-de-minuit",
