@@ -2,6 +2,23 @@
  "maj": "2026-12-31",
  "infos": [
   {
+   "id": "alerte-vent-1er-janvier-2027",
+   "r": "Sécurité",
+   "t": "Alerte orange vent vendredi 1er janvier",
+   "l": [
+    "Les Yvelines sont en vigilance orange vent le vendredi 1er janvier, de 10 h à 18 h.",
+    "Rafales fréquentes de 60 à 90 km/h dès la fin de nuit et jusqu'en milieu de soirée. Pointes possibles de 95 à 110 km/h par endroits.",
+    "Évitez autant que possible les déplacements et ne circulez pas dans les zones boisées.",
+    "Protégez les biens exposés au vent ou aux chutes de branches. Suivez l'évolution sur meteofrance.com."
+   ],
+   "d": "2026-12-31",
+   "f": "2027-01-01",
+   "s": "Site de la mairie",
+   "u": "https://www.ville-st-remy-chevreuse.fr/actualite/alerte-orange-vent-dans-les-yvelines/",
+   "b": "o",
+   "a": 1
+  },
+  {
    "id": "attestations-garde",
    "r": "Écoles",
    "t": "Attestations fiscales de garde",
