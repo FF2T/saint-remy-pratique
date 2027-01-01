@@ -1,20 +1,20 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "infos": [
   {
    "id": "alerte-vent-1er-janvier-2027",
    "r": "Sécurité",
    "t": "Alerte orange vent vendredi 1er janvier",
    "l": [
-    "Les Yvelines sont en vigilance orange vent le vendredi 1er janvier, de 10 h à 18 h.",
-    "Rafales fréquentes de 60 à 90 km/h dès la fin de nuit et jusqu'en milieu de soirée. Pointes possibles de 95 à 110 km/h par endroits.",
-    "Évitez autant que possible les déplacements et ne circulez pas dans les zones boisées.",
+    "Les Yvelines sont en vigilance orange vent le vendredi 1er janvier, de 10 h à 18 h, selon le bulletin du 31 décembre.",
+    "Rafales fréquentes de 60 à 90 km/h jusqu'en milieu de soirée. Pointes possibles de 95 à 110 km/h par endroits.",
+    "Évitez autant que possible les déplacements. L'accès aux forêts est interdit jusqu'au samedi 2 janvier à 12 h.",
     "Protégez les biens exposés au vent ou aux chutes de branches. Suivez l'évolution sur meteofrance.com."
    ],
    "d": "2026-12-31",
    "f": "2027-01-01",
-   "s": "Site de la mairie",
-   "u": "https://www.ville-st-remy-chevreuse.fr/actualite/alerte-orange-vent-dans-les-yvelines/",
+   "s": "Mairie des Loges-en-Josas, bulletin de la préfecture",
+   "u": "https://www.mairieleslogesenjosas.fr/actualite/tempete-eric-les-yvelines-en-vigilance-orange-vent-ce-vendredi-1er-janvier/",
    "b": "o",
    "a": 1
   },
@@ -103,12 +103,14 @@
   {
    "id": "cambriolages-dec-2026",
    "r": "Sécurité",
-   "t": "Cambriolages signalés dans plusieurs quartiers",
+   "t": "Cambriolages : ils continuent, de jour comme de nuit",
    "l": [
-    "Rhodon, Beauséjour et Beauplan, souvent en début de soirée.",
+    "La gendarmerie dit que les cambriolages continuent à Saint-Rémy, à toute heure, selon un message du groupe le 31 décembre. Une enquête est en cours.",
+    "Quartiers cités par des habitants : Rhodon, Beauséjour et Beauplan.",
+    "Les voleurs passeraient surtout par les fenêtres et chercheraient des bijoux. Ils agiraient très vite.",
     "Un fait suspect ou un cambriolage : appelez le 17."
    ],
-   "d": "2026-12-25",
+   "d": "2026-12-31",
    "f": "2027-01-15",
    "s": "Groupe Signal Infos Saint Rémy",
    "b": "h",
@@ -217,6 +219,23 @@
    "a": 0
   },
   {
+   "id": "forets-interdites-tempete-janvier-2027",
+   "r": "Sécurité",
+   "t": "Forêts interdites jusqu'au samedi 2 janvier à midi",
+   "l": [
+    "Un arrêté du préfet interdit l'accès à tous les bois et forêts des Yvelines, publics et privés.",
+    "L'interdiction court du vendredi 1er janvier à 6 h au samedi 2 janvier à 12 h, de jour comme de nuit.",
+    "Elle vise aussi les routes forestières et les sentiers de randonnée. Risque de chutes d'arbres et de branches.",
+    "Exceptions : secours, personnes autorisées, propriétaires et habitants de parcelles ou de maisons enclavées en forêt."
+   ],
+   "d": "2026-12-31",
+   "f": "2027-01-02",
+   "s": "Préfet des Yvelines, arrêté publié par la mairie d'Achères",
+   "u": "https://mairie-acheres78.fr/wp-content/uploads/2026/12/20261231_ap_interdiction_acces_foret_tempete_eric_raa_2.pdf",
+   "b": "o",
+   "a": 1
+  },
+  {
    "id": "forum-metiers",
    "r": "Écoles",
    "t": "Forum des métiers au collège Coubertin",
@@ -241,21 +260,6 @@
    "f": "2027-01-05",
    "s": "Groupe Signal Infos Saint Rémy",
    "b": "c",
-   "a": 0
-  },
-  {
-   "id": "mairie-31-decembre-2026",
-   "r": "Services",
-   "t": "Mairie : fermeture anticipée le 31 décembre",
-   "l": [
-    "Services administratifs, techniques et police municipale : fermeture à 16 h.",
-    "Services d'animation : fermeture à 17 h 30."
-   ],
-   "d": "2026-12-27",
-   "f": "2026-12-31",
-   "s": "Site de la mairie",
-   "u": "https://www.ville-st-remy-chevreuse.fr/actualite/infos-ccas-2-2-3/",
-   "b": "o",
    "a": 0
   },
   {
@@ -338,30 +342,50 @@
   {
    "id": "rer-b-coupure",
    "r": "Transports",
-   "t": "RER B : toujours pas de date de reprise entre Antony et Le Guichet",
+   "t": "RER B : toujours pas de date de reprise, des renforts demandés pour le 4 janvier",
    "l": [
-    "Pas de reprise cette semaine et aucune date annoncée. Le trafic reprendra d'abord avec moins de trains, plus lents.",
-    "Entre Saint-Rémy et Le Guichet, des trains circulent en navette, environ toutes les 20 minutes selon l'info du 21 décembre.",
-    "Bus entre Le Guichet et La Croix de Berny, avec changement à Massy-Palaiseau. Le Guichet - Massy : toutes les 12 min en pointe, 15 min en heure creuse. Massy - La Croix de Berny : 6 et 10 min. Compte près de 1 h 30 entre Le Guichet et Antony, selon un habitant.",
-    "Avec un Navigo annuel ou mensuel, l'Orlyval est gratuit depuis Antony pour rejoindre la ligne 14. Autre trajet vers Paris : bus puis train par Versailles."
+    "Aucun RER B entre Antony et Le Guichet, sans date de reprise au 31 décembre. Le trafic reprendra d'abord avec moins de trains, plus lents.",
+    "Si le trafic reste insuffisant le lundi 4 janvier, la Région demande plus de bus et de RER C à Massy. Lignes et horaires à confirmer.",
+    "Entre Saint-Rémy et Le Guichet, un train toutes les 20 minutes environ. Ensuite, bus du Guichet à La Croix de Berny, avec changement à Massy-Palaiseau. Un habitant a mis près de 1 h 30 entre Le Guichet et Antony.",
+    "Pour rejoindre la ligne 14 : RER C de Massy à Pont de Rungis, ou Orlyval depuis Antony, gratuit avec un Navigo mensuel ou annuel. Autre trajet vers Paris : bus puis train par Versailles."
    ],
-   "d": "2026-12-29",
-   "s": "maligneb.fr, blog du RER B, et groupe Signal Infos Saint Rémy",
-   "u": "https://maligneb.fr/rer-b-incendie-de-massy-palaiseau/",
+   "d": "2026-12-31",
+   "s": "Île-de-France Mobilités, blog du RER B, Sortiraparis et groupe Signal Infos Saint Rémy",
+   "u": "https://presse.iledefrance-mobilites.fr/incendie-a-la-gare-de-massy-palaiseau-rer-b-valerie-pecresse-a-demande-danticiper-la-rentree-du-4-janvier-2027-et-annonce-un-dispositif-de-dedommagement/?lang=fr",
    "b": "o",
    "a": 1
   },
   {
+   "id": "rer-b-dedommagement-2027",
+   "r": "Transports",
+   "t": "RER B : 45,40 € de dédommagement annoncés en avril",
+   "l": [
+    "Île-de-France Mobilités annonce un demi-mois de Navigo, soit 45,40 €, pour les voyageurs de l'axe de Saint-Rémy. C'est lié à la ponctualité de 2026.",
+    "Le versement par la RATP est prévu en avril 2027.",
+    "La Région demande aussi 30 € de plus pour la coupure de Massy. L'accord de la RATP reste à confirmer.",
+    "Abonnements concernés et démarche à confirmer."
+   ],
+   "d": "2026-12-31",
+   "f": "2027-04-30",
+   "s": "Île-de-France Mobilités",
+   "u": "https://presse.iledefrance-mobilites.fr/incendie-a-la-gare-de-massy-palaiseau-rer-b-valerie-pecresse-a-demande-danticiper-la-rentree-du-4-janvier-2027-et-annonce-un-dispositif-de-dedommagement/?lang=fr",
+   "b": "o",
+   "a": 0
+  },
+  {
    "id": "rer-b-ete-2027",
    "r": "Transports",
-   "t": "RER B l'été prochain",
+   "t": "RER B : fermé entre Massy et Saint-Rémy du 17 juillet au 15 août",
    "l": [
-    "Coupure annoncée entre Saint-Rémy et Massy du 17 juillet au 15 août."
+    "Aucun train entre Massy-Palaiseau et Saint-Rémy du 17 juillet au 15 août 2027 inclus, pour des travaux.",
+    "Des bus de remplacement desserviront toutes les gares fermées, jusqu'à Saint-Rémy. Leurs horaires sont attendus en mars.",
+    "Du 24 juillet au 15 août, moins de trains sur toute la ligne et aucun entre Gare du Nord et La Plaine - Stade de France."
    ],
    "d": "2026-12-02",
    "f": "2027-08-15",
-   "s": "Presse, relayée dans le groupe Signal Infos Saint Rémy",
-   "b": "c",
+   "s": "maligneb.fr, blog du RER B",
+   "u": "https://maligneb.fr/rerb-travaux-ete-2027/",
+   "b": "o",
    "a": 0
   },
   {
@@ -383,11 +407,13 @@
   {
    "id": "sapins-2027",
    "r": "Déchets",
-   "t": "Que faire de son sapin",
+   "t": "Sapin de Noël : à sortir avec les végétaux",
    "l": [
-    "Le Siom a publié ses consignes de collecte. Dates à lire sur son site."
+    "Saint-Rémy n'est pas dans la liste des collectes spéciales de sapins publiée par le Siom.",
+    "Sapin naturel, sans décorations : sortez-le la veille de la collecte des déchets végétaux. Votre jour de passage est sur la page « Jours et points de collecte » du Siom.",
+    "Sapin floqué ou artificiel : avec les ordures ménagères."
    ],
-   "d": "2026-12-21",
+   "d": "2027-01-01",
    "f": "2027-01-31",
    "s": "Siom",
    "u": "https://www.siom.fr/2026/12/21/collecte-des-sapins-2027/",
@@ -407,6 +433,22 @@
    "d": "2026-12-29",
    "s": "Mairie de Toussus-le-Noble et InfosYvelines",
    "u": "https://www.mairie-toussus.fr/sante/303088",
+   "b": "o",
+   "a": 0
+  },
+  {
+   "id": "urgence-sms-114",
+   "r": "Sécurité",
+   "t": "Urgence : un SMS au 114 si vous ne pouvez pas parler",
+   "l": [
+    "Si vous ne pouvez pas parler à voix haute sans danger, envoyez un SMS au 114. Service-public.fr donne l'exemple d'un agresseur présent dans la pièce.",
+    "Donnez votre nom, votre adresse précise et le motif.",
+    "C'est gratuit, 24 h sur 24 et 7 jours sur 7. Le 114 est d'abord destiné aux personnes sourdes, malentendantes ou aphasiques.",
+    "Si vous pouvez parler, appelez le 17 ou le 112."
+   ],
+   "d": "2027-01-01",
+   "s": "Service-public.fr",
+   "u": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
    "b": "o",
    "a": 0
   },
