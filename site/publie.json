@@ -1,23 +1,6 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "infos": [
-  {
-   "id": "alerte-vent-1er-janvier-2027",
-   "r": "Sécurité",
-   "t": "Alerte orange vent vendredi 1er janvier",
-   "l": [
-    "Les Yvelines sont en vigilance orange vent le vendredi 1er janvier, de 10 h à 18 h, selon le bulletin du 31 décembre.",
-    "Rafales fréquentes de 60 à 90 km/h jusqu'en milieu de soirée. Pointes possibles de 95 à 110 km/h par endroits.",
-    "Évitez autant que possible les déplacements. L'accès aux forêts est interdit jusqu'au samedi 2 janvier à 12 h.",
-    "Protégez les biens exposés au vent ou aux chutes de branches. Suivez l'évolution sur meteofrance.com."
-   ],
-   "d": "2026-12-31",
-   "f": "2027-01-01",
-   "s": "Mairie des Loges-en-Josas, bulletin de la préfecture",
-   "u": "https://www.mairieleslogesenjosas.fr/actualite/tempete-eric-les-yvelines-en-vigilance-orange-vent-ce-vendredi-1er-janvier/",
-   "b": "o",
-   "a": 1
-  },
   {
    "id": "attestations-garde",
    "r": "Écoles",
@@ -188,21 +171,6 @@
    "a": 0
   },
   {
-   "id": "collecte-jour-de-lan",
-   "r": "Déchets",
-   "t": "Collecte du jour de l'An",
-   "l": [
-    "La collecte est assurée.",
-    "La déchèterie de Villejust ferme à 16 h 30 le 31 décembre. Tous les sites sont fermés le 1er janvier."
-   ],
-   "d": "2026-12-24",
-   "f": "2027-01-01",
-   "s": "Siom",
-   "u": "https://www.siom.fr/",
-   "b": "o",
-   "a": 0
-  },
-  {
    "id": "cours-espagnol-arc",
    "r": "Services",
    "t": "Cours d'espagnol pour adultes à l'ARC",
@@ -288,23 +256,6 @@
    "d": "2026-12-27",
    "s": "Annuaire de la mairie",
    "u": "https://www.ville-st-remy-chevreuse.fr/fiche-annuaire/maison-marius/",
-   "b": "o",
-   "a": 0
-  },
-  {
-   "id": "nouvel-an-transports-2026",
-   "r": "Transports",
-   "t": "Nuit du 31 décembre : bus N122 entre Châtelet et Saint-Rémy",
-   "l": [
-    "Le RER B venant de Paris s'arrête à Antony. Le Noctilien N122 le remplace, de Châtelet à Saint-Rémy. Les bus de nuit roulent comme une nuit de week-end.",
-    "Attention au bus de remplacement : dernier départ de Massy-Palaiseau vers Le Guichet vers 0 h 10, selon les horaires habituels cités par InfosYvelines et Sortiraparis. Aucune prolongation trouvée.",
-    "Transports gratuits du jeudi 31 décembre à 17 h au vendredi 1er janvier à midi, hors dessertes des aéroports.",
-    "Horaires du N122 et trains de nuit entre Le Guichet et Saint-Rémy à confirmer. Vérifie sur l'appli Île-de-France Mobilités avant de partir."
-   ],
-   "d": "2026-12-30",
-   "f": "2027-01-01",
-   "s": "Île-de-France Mobilités, InfosYvelines et Sortiraparis",
-   "u": "https://www.iledefrance-mobilites.fr/en/actualites/nuit-du-31-decembre-on-vous-depose",
    "b": "o",
    "a": 0
   },
