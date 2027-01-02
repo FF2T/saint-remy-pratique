@@ -261,6 +261,21 @@
    "a": 0
   },
   {
+   "id": "kine-domicile-chevreuse",
+   "r": "Services",
+   "t": "Kiné à domicile : une piste à Chevreuse",
+   "l": [
+    "Le cabinet de kinés du 2 route de Choisel, à Chevreuse, se déplacerait en cas d'urgence, selon une personne du groupe.",
+    "Il faut une ordonnance.",
+    "Déplacement à Saint-Rémy à confirmer auprès du cabinet."
+   ],
+   "d": "2027-01-02",
+   "f": "2027-03-31",
+   "s": "Groupe Signal Infos Saint Rémy",
+   "b": "c",
+   "a": 0
+  },
+  {
    "id": "mairie-horaires",
    "r": "Services",
    "t": "Mairie",
@@ -353,19 +368,19 @@
   {
    "id": "rer-b-coupure",
    "r": "Transports",
-   "t": "RER B : reprise annoncée ce samedi 2 janvier sur toute la ligne",
+   "t": "RER B : le trafic a repris sur toute la ligne",
    "l": [
-    "La RATP a annoncé le 1er janvier que les trains roulent à nouveau entre Antony et Le Guichet dès samedi matin. Heure du premier train à confirmer.",
+    "La RATP a confirmé la reprise samedi 2 janvier au matin, y compris entre Antony et Le Guichet.",
     "Vers Saint-Rémy, aux heures de pointe : un train toutes les 15 minutes ce week-end, toutes les 12 minutes le lundi 4 janvier.",
     "Ralentissements possibles autour de Massy. Dans cette gare, des écrans, des ascenseurs et des bornes d'appel restent en panne.",
-    "Les bus de remplacement sont maintenus au moins jusqu'au mardi 5 janvier. Gratuité d'Orlyval après la reprise à confirmer. Vérifiez le trafic avant de partir."
+    "Bus de remplacement maintenus entre La Croix de Berny et Le Guichet, au moins jusqu'au mardi 5 janvier, avec un changement à Massy."
    ],
-   "d": "2027-01-01",
+   "d": "2027-01-02",
    "f": "2027-01-05",
-   "s": "Blog du RER B, et RATP citée par Citoyens.com avec l'AFP",
-   "u": "https://maligneb.fr/rer-b-reprise-de-la-circulation-sur-toute-la-ligne-des-le-samedi-2-janvier-2027/",
+   "s": "RATP",
+   "u": "https://www.ratp.fr/infos-trafic/rer-transilien/b",
    "b": "o",
-   "a": 1
+   "a": 0
   },
   {
    "id": "rer-b-dedommagement-2027",
@@ -877,6 +892,18 @@
    "n": "Nuits de la lecture. Parents et enfants dès 5 ans, 15 € par duo, 8 places.",
    "s": "Mairie de Saint-Rémy",
    "u": "https://www.ville-st-remy-chevreuse.fr/mercredi-20-janvier/"
+  },
+  {
+   "id": "lecture-ballet-2027",
+   "d": "2027-01-24",
+   "h": "15 h",
+   "t": "Lecture de ballet : L'Enfant et les Sortilèges",
+   "l": "Complexe sportif des 3 rivières, salle de danse, 9 rue des Écoles",
+   "v": "Saint-Rémy",
+   "k": "ge",
+   "n": "Nuits de la lecture. Lecture, extraits de ballet et atelier dansé, 2 h. Dès 6 ans. Places limitées, pensez à réserver.",
+   "s": "Mairie de Saint-Rémy",
+   "u": "https://www.ville-st-remy-chevreuse.fr/dimanche-24-janvier/"
   },
   {
    "id": "lecture-musicale-devos-2027",
